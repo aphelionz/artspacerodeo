@@ -1,5 +1,16 @@
 [
   {
+    "title": "hyperVISIBLE: Building Community in Diaspora through Contemporary Art",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://www.bowdoin.edu/art-museum/exhibitions/2027/hypervisible.html",
+    "image_url": "https://www.bowdoin.edu/art-museum/exhibitions/2026/images/hypervisible-website-exhibition-thumbnail.jpg",
+    "description": null,
+    "school_id": "bowdoin",
+    "scraped_at": "2026-12-01T02:22:03Z",
+    "id": "bowdoin-hypervisible-building-community-in-diaspora-through-contemporary-art"
+  },
+  {
     "title": "What Did They Wear?: The Art of Personal Adornment in the Ancient Mediterranean",
     "start_date": null,
     "end_date": null,
@@ -7,7 +18,7 @@
     "image_url": "https://www.bowdoin.edu/art-museum/exhibitions/2026/images/ancient-adornment-website-exhibition-thumbnail.jpg",
     "description": null,
     "school_id": "bowdoin",
-    "scraped_at": "2026-11-14T13:33:48Z",
+    "scraped_at": "2026-12-01T02:22:03Z",
     "id": "bowdoin-what-did-they-wear-the-art-of-personal-adornment-in-the-ancient-mediterranean"
   },
   {
@@ -18,19 +29,8 @@
     "image_url": "https://www.bowdoin.edu/art-museum/exhibitions/2026/images/healing-website-exhibition-thumbnail.jpg",
     "description": null,
     "school_id": "bowdoin",
-    "scraped_at": "2026-11-14T13:33:48Z",
+    "scraped_at": "2026-12-01T02:22:03Z",
     "id": "bowdoin-healing-in-apartheid-south-africa-michael-goldblatt-s-photographs-of-the-alex-clinic"
-  },
-  {
-    "title": "USA @ 250",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://www.bowdoin.edu/art-museum/exhibitions/2026/usa@250.html",
-    "image_url": "https://www.bowdoin.edu/art-museum/exhibitions/2026/images/usaat250-website-exhibition-thumbnail1.jpg",
-    "description": null,
-    "school_id": "bowdoin",
-    "scraped_at": "2026-11-14T13:33:48Z",
-    "id": "bowdoin-usa-250"
   },
   {
     "title": "Currents: Art Since 1900",
@@ -40,7 +40,7 @@
     "image_url": "https://www.bowdoin.edu/art-museum/exhibitions/2026/images/currents-website-exhibition-thumbnail-v3.jpg",
     "description": null,
     "school_id": "bowdoin",
-    "scraped_at": "2026-11-14T13:33:48Z",
+    "scraped_at": "2026-12-01T02:22:03Z",
     "id": "bowdoin-currents-art-since-1900"
   },
   {
@@ -51,7 +51,7 @@
     "image_url": "https://www.bowdoin.edu/art-museum/exhibitions/2026/images/legacies-website-exhibition-thumbnail.jpg",
     "description": null,
     "school_id": "bowdoin",
-    "scraped_at": "2026-11-14T13:33:48Z",
+    "scraped_at": "2026-12-01T02:22:03Z",
     "id": "bowdoin-legacies-art-from-renaissance-europe-and-the-americas"
   },
   {
@@ -62,7 +62,7 @@
     "image_url": "https://www.bowdoin.edu/art-museum/exhibitions/2027/images/wyvern-website-exhibition-thumbnail-800x500-v2.jpg",
     "description": null,
     "school_id": "bowdoin",
-    "scraped_at": "2026-11-14T13:33:48Z",
+    "scraped_at": "2026-12-01T02:22:03Z",
     "id": "bowdoin-medieval-art-from-the-wyvern-collection-global-networks-and-creative-connections"
   },
   {
@@ -73,7 +73,7 @@
     "image_url": "https://www.bates.edu/museum/files/2026/06/2020.6.1.webp",
     "description": null,
     "school_id": "bates",
-    "scraped_at": "2026-11-14T13:33:49Z",
+    "scraped_at": "2026-12-01T02:22:04Z",
     "id": "bates-rooted-and-rising-introducing-the-permanent-collection"
   },
   {
@@ -84,7 +84,7 @@
     "image_url": "https://www.bates.edu/museum/files/2026/09/2018.5.45.webp",
     "description": null,
     "school_id": "bates",
-    "scraped_at": "2026-11-14T13:33:49Z",
+    "scraped_at": "2026-12-01T02:22:04Z",
     "id": "bates-carl-sprinchorn-points-of-view"
   },
   {
@@ -95,7 +95,7 @@
     "image_url": "https://museum-backend.colby.edu/wp-content/uploads/2026/08/DSC2350_DxO.jpg",
     "description": "Explore rare photographs, prints, and albums depicting Cuba, the Philippines, and Puerto Rico under Spanish colonial rule, including many never before exhibited.",
     "school_id": "colby",
-    "scraped_at": "2026-11-14T13:33:50Z",
+    "scraped_at": "2026-12-01T02:22:06Z",
     "id": "colby-the-sun-never-sets-photographs-and-prints-of-cuba-the-philippines-and-puerto-rico-from-the-hispanic-society-museum-and-library"
   },
   {
@@ -104,9 +104,9 @@
     "end_date": "2027-03-14",
     "url": "https://museum.colby.edu/exhibitions/why-look-at-horses",
     "image_url": "https://museum-backend.colby.edu/wp-content/uploads/2026/08/178.2020-1.jpg",
-    "description": "An exploration of what remains of our relationship to horses—captured across photographs, drawings, prints, and video from the nineteenth century to today.",
+    "description": "An exploration of what remains of our relationship to horses\u2014captured across photographs, drawings, prints, and video from the nineteenth century to today.",
     "school_id": "colby",
-    "scraped_at": "2026-11-14T13:33:50Z",
+    "scraped_at": "2026-12-01T02:22:06Z",
     "id": "colby-why-look-at-horses"
   },
   {
@@ -117,7 +117,7 @@
     "image_url": "https://museum-backend.colby.edu/wp-content/uploads/2026/01/03_1959_Campos-Pons-Maria-Magdalena_Freedom-Trap.jpg",
     "description": "Featuring approximately fifty contemporary and vibrant artworks connecting the histories of Cuba, Guam, the Philippines, Puerto Rico, and their diasporas.",
     "school_id": "colby",
-    "scraped_at": "2026-11-14T13:33:50Z",
+    "scraped_at": "2026-12-01T02:22:06Z",
     "id": "colby-imagining-an-archipelago-art-from-cuba-guam-the-philippines-puerto-rico-and-their-diasporas"
   },
   {
@@ -126,9 +126,9 @@
     "end_date": "2029-12-31",
     "url": "https://museum.colby.edu/exhibitions/quick-things-passing-the-alex-katz-collection",
     "image_url": "https://museum-backend.colby.edu/wp-content/uploads/2026/01/1997.042_001.jpg",
-    "description": "A career-spanning selection of paintings, prints, drawings, and sculptures reflecting Alex Katz’s enduring attention to the ever-shifting qualities of the people and landscapes around him.",
+    "description": "A career-spanning selection of paintings, prints, drawings, and sculptures reflecting Alex Katz\u2019s enduring attention to the ever-shifting qualities of the people and landscapes around him.",
     "school_id": "colby",
-    "scraped_at": "2026-11-14T13:33:50Z",
+    "scraped_at": "2026-12-01T02:22:06Z",
     "id": "colby-alex-katz-quick-things-passing"
   },
   {
@@ -137,32 +137,10 @@
     "end_date": "2027-12-31",
     "url": "https://museum.colby.edu/exhibitions/some-american-stories",
     "image_url": "https://museum-backend.colby.edu/wp-content/uploads/2025/05/2023.046_002_pm1.jpg",
-    "description": "A thematic presentation of works from the Colby collection in the museum’s Lunder Wing that leads visitors on a journey from before the founding of the United States to the present day.",
+    "description": "A thematic presentation of works from the Colby collection in the museum\u2019s Lunder Wing that leads visitors on a journey from before the founding of the United States to the present day.",
     "school_id": "colby",
-    "scraped_at": "2026-11-14T13:33:50Z",
+    "scraped_at": "2026-12-01T02:22:06Z",
     "id": "colby-some-american-stories"
-  },
-  {
-    "title": "Post Mortem: In The Wake of Craft at 49 Oak",
-    "start_date": "2026-11-06",
-    "end_date": "2026-11-17",
-    "url": "https://meca.edu/event/fb659ec/",
-    "image_url": null,
-    "description": null,
-    "school_id": "meca",
-    "scraped_at": "2026-11-14T13:33:52Z",
-    "id": "meca-post-mortem-in-the-wake-of-craft-at-49-oak"
-  },
-  {
-    "title": "Home After Dark: MAT Program Exhibition",
-    "start_date": "2026-11-29",
-    "end_date": "2027-01-09",
-    "url": "https://meca.edu/event/630e2ee/",
-    "image_url": null,
-    "description": null,
-    "school_id": "meca",
-    "scraped_at": "2026-11-14T13:33:52Z",
-    "id": "meca-home-after-dark-mat-program-exhibition"
   },
   {
     "title": "Handmade Holiday Pop-Up at 49 Oak",
@@ -172,18 +150,29 @@
     "image_url": null,
     "description": null,
     "school_id": "meca",
-    "scraped_at": "2026-11-14T13:33:52Z",
+    "scraped_at": "2026-12-01T02:22:07Z",
     "id": "meca-handmade-holiday-pop-up-at-49-oak"
   },
   {
-    "title": "Banu Cennetoğlu",
+    "title": "Command: _Interpolate Thesis // 2026 Master of Architecture Thesis Exhibition",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://calendar.massart.edu/event/master-of-architecture-thesis-exhibition-2026",
+    "image_url": null,
+    "description": null,
+    "school_id": "massart",
+    "scraped_at": "2026-12-01T02:22:09Z",
+    "id": "massart-command-interpolate-thesis-2026-master-of-architecture-thesis-exhibition"
+  },
+  {
+    "title": "Banu Cenneto\u011flu",
     "start_date": null,
     "end_date": null,
     "url": "https://maam.massart.edu/exhibition/banu-cennetoglu",
     "image_url": null,
     "description": null,
     "school_id": "massart",
-    "scraped_at": "2026-11-14T13:33:53Z",
+    "scraped_at": "2026-12-01T02:22:09Z",
     "id": "massart-banu-cenneto-lu"
   },
   {
@@ -194,7 +183,7 @@
     "image_url": null,
     "description": null,
     "school_id": "massart",
-    "scraped_at": "2026-11-14T13:33:53Z",
+    "scraped_at": "2026-12-01T02:22:09Z",
     "id": "massart-robert-lazzarini"
   },
   {
@@ -205,7 +194,7 @@
     "image_url": null,
     "description": null,
     "school_id": "massart",
-    "scraped_at": "2026-11-14T13:33:53Z",
+    "scraped_at": "2026-12-01T02:22:09Z",
     "id": "massart-baseera-khan"
   },
   {
@@ -216,7 +205,7 @@
     "image_url": "https://maam.massart.edu/sites/default/files/styles/exhibition_teaser_small_1x/public/2024-06/1A3A2574_MelTaing_16.jpg?h=0ea322e6&itok=umvAKbTk",
     "description": null,
     "school_id": "massart",
-    "scraped_at": "2026-11-14T13:33:53Z",
+    "scraped_at": "2026-12-01T02:22:09Z",
     "id": "massart-freedom-baird-m-16"
   },
   {
@@ -227,7 +216,7 @@
     "image_url": "https://www.brandeis.edu/rose/exhibitions/index.html/2026/jenna-gribbon-images/gribbon-entwined-square.jpg",
     "description": "\"Jenna Gribbon: Entwined\" is the first major solo museum exhibition of paintings by Jenna Gribbon, bringing together more than forty works from 2001 to the present, including new paintings created specifically for the exhibition. Through intimate portrayals of family, friends, and loved ones, Gribbo",
     "school_id": "brandeis",
-    "scraped_at": "2026-11-14T13:33:54Z",
+    "scraped_at": "2026-12-01T02:22:10Z",
     "id": "brandeis-jenna-gribbon-entwined"
   },
   {
@@ -238,7 +227,7 @@
     "image_url": "https://www.brandeis.edu/rose/exhibitions/index.html/2026/yinka-shonibare-images/sanctuary-city-square.jpg",
     "description": "Yinka Shonibare's poignant installation, \"Sanctuary City,\" explores the contested nature of refuge through illuminated miniature architectural models, tracing the historical and political complexities of sanctuary while confronting the moral imperatives of protection in an era of global displacement",
     "school_id": "brandeis",
-    "scraped_at": "2026-11-14T13:33:54Z",
+    "scraped_at": "2026-12-01T02:22:10Z",
     "id": "brandeis-yinka-shonibare-sanctuary"
   },
   {
@@ -249,7 +238,7 @@
     "image_url": "https://www.brandeis.edu/rose/exhibitions/index.html/2026/chromaform-images/chromaform-square-3.jpg",
     "description": "\"ChromaForm\" explores a pivotal moment in mid-twentieth-century abstraction, when artists turned away from the gestural intensity of Abstract Expressionism toward a visual language grounded in perception, geometry, and color, using crisp lines, shaped canvases, and dynamic chromatic relationships to",
     "school_id": "brandeis",
-    "scraped_at": "2026-11-14T13:33:54Z",
+    "scraped_at": "2026-12-01T02:22:10Z",
     "id": "brandeis-chromaform"
   },
   {
@@ -260,7 +249,7 @@
     "image_url": "https://www.brandeis.edu/rose/exhibitions/index.html/2026/enlighten-images/enlighten-square.jpg",
     "description": "\"En/Lighten: Material & Metaphor\" examines how contemporary artists have transformed artificial light into an expressive artistic medium charged with emotional, political, and metaphysical meaning.",
     "school_id": "brandeis",
-    "scraped_at": "2026-11-14T13:33:54Z",
+    "scraped_at": "2026-12-01T02:22:10Z",
     "id": "brandeis-en-lighten-material-metaphor"
   },
   {
@@ -271,7 +260,7 @@
     "image_url": "https://www.brandeis.edu/rose/exhibitions/index.html/2015/images/dion-thumb-2.jpg",
     "description": "Permanent Installation",
     "school_id": "brandeis",
-    "scraped_at": "2026-11-14T13:33:54Z",
+    "scraped_at": "2026-12-01T02:22:10Z",
     "id": "brandeis-mark-dion-the-undisciplined-collector"
   },
   {
@@ -282,7 +271,7 @@
     "image_url": "https://www.brandeis.edu/rose/exhibitions/index.html/2021/light-of-reason-images/light-of-reason-735x735.jpg",
     "description": "Permanent installation",
     "school_id": "brandeis",
-    "scraped_at": "2026-11-14T13:33:54Z",
+    "scraped_at": "2026-12-01T02:22:10Z",
     "id": "brandeis-chris-burden-light-of-reason"
   },
   {
@@ -291,64 +280,53 @@
     "end_date": "2027-01-10",
     "url": "https://www.middlebury.edu/museum/exhibitions/2026/michelangelo-lovelace-art-saved-my-life",
     "image_url": "https://www.middlebury.edu/museum/sites/default/files/styles/240x135/public/2026-06/michelangelo_lovelace_self_portrait_1200w.jpg?fv=zQDSuF1g&itok=Q7oiFFQm",
-    "description": "After receiving technical training and gaining knowledge of art history, Lovelace chose to paint in an intentionally simplified manner because it allowed him to show what he called “the raw power of life in the inner cities of America.” He depicted crime, drugs, poverty, and sin, but also community,",
+    "description": "After receiving technical training and gaining knowledge of art history, Lovelace chose to paint in an intentionally simplified manner because it allowed him to show what he called \u201cthe raw power of life in the inner cities of America.\u201d He depicted crime, drugs, poverty, and sin, but also community,",
     "school_id": "middlebury",
-    "scraped_at": "2026-11-14T13:33:56Z",
+    "scraped_at": "2026-12-01T02:22:11Z",
     "id": "middlebury-michelangelo-lovelace-art-saved-my-life"
   },
   {
+    "title": "Royal Portraits and Sacred Texts: Indian Paintings from the Collection of Vikram and Nalini Dogra",
+    "start_date": "2027-02-19",
+    "end_date": "2027-05-02",
+    "url": "https://www.middlebury.edu/museum/exhibitions/2026/royal-portraits-and-sacred-texts-indian-paintings-from-the-collection-of-vikram-and-nalini-dogra",
+    "image_url": "https://www.middlebury.edu/museum/sites/default/files/styles/240x135/public/2026-11/royal_portraits_vishnu_and_lakshmi_riding_garuda_detail_900w.jpg?fv=_Ax84FzA&itok=S5gczspS",
+    "description": "While some of the paintings in this exhibition portray rulers in palatial settings or pursuing elite pastimes, others illustrate episodes from sacred or dynastic narratives, and still others evoke music, time, and philosophical concepts. In its own way, each painting visualizes something we cannot c",
+    "school_id": "middlebury",
+    "scraped_at": "2026-12-01T02:22:11Z",
+    "id": "middlebury-royal-portraits-and-sacred-texts-indian-paintings-from-the-collection-of-vikram-and-nalini-dogra"
+  },
+  {
+    "title": "Memory and Domesticity: Recent Art of the Americas",
+    "start_date": "2027-02-19",
+    "end_date": "2027-05-02",
+    "url": "https://www.middlebury.edu/museum/exhibitions/2026/memory-and-domesticity-recent-art-of-the-americas",
+    "image_url": "https://www.middlebury.edu/museum/sites/default/files/styles/240x135/public/2026-11/ivan_navarro_blue_electric_chair_900w.jpg?fv=ULLse7dA&itok=-cRI8PxS",
+    "description": "Memories are sticky, messy even. Held in our minds, where they change over time, memories equally adhere to\u2014or are triggered by\u2014the materiality of daily life. Drawn from recent artistic practices ranging from video and sculptural installation to communal processes of embroidery and artists\u2019 books, t",
+    "school_id": "middlebury",
+    "scraped_at": "2026-12-01T02:22:11Z",
+    "id": "middlebury-memory-and-domesticity-recent-art-of-the-americas"
+  },
+  {
     "title": "Concept : Process",
-    "start_date": null,
-    "end_date": null,
+    "start_date": "2026-10-31",
+    "end_date": "2026-12-19",
     "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/concept-process",
-    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/20261102-sfd-02.jpeg?itok=5acG_lrq",
+    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/20261102-sfd-02.jpeg?itok=YuFV4I3Z",
     "description": null,
     "school_id": "hood",
-    "scraped_at": "2026-11-14T13:33:57Z",
+    "scraped_at": "2026-12-01T02:22:13Z",
     "id": "hood-concept-process"
-  },
-  {
-    "title": "Animal, Vegetable, Mineral: Making Colors in Europe, 1400–1800",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/animal-vegetable-mineral",
-    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/animal_vegetable_mineral_installation_1.jpg?itok=ncXbHoD2",
-    "description": null,
-    "school_id": "hood",
-    "scraped_at": "2026-11-14T13:33:57Z",
-    "id": "hood-animal-vegetable-mineral-making-colors-in-europe-1400-1800"
-  },
-  {
-    "title": "Shared Ground: Asian American Art in Conversation",
-    "start_date": "2026-08-22",
-    "end_date": "2026-11-28",
-    "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/shared-ground",
-    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/shared_ground_installation_1.jpeg?itok=xeaJ_HCF",
-    "description": null,
-    "school_id": "hood",
-    "scraped_at": "2026-11-14T13:33:57Z",
-    "id": "hood-shared-ground-asian-american-art-in-conversation"
-  },
-  {
-    "title": "La Mirada Boricua: Making Spaces for Self-Reflection and Decolonial Thought",
-    "start_date": "2026-06-27",
-    "end_date": "2026-11-21",
-    "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/la-mirada-boricua",
-    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/la_mirada_boricua_install.jpeg?itok=AFe8xn3m",
-    "description": null,
-    "school_id": "hood",
-    "scraped_at": "2026-11-14T13:33:57Z",
-    "id": "hood-la-mirada-boricua-making-spaces-for-self-reflection-and-decolonial-thought"
   },
   {
     "title": "The Changing Figure in American Art",
     "start_date": null,
     "end_date": null,
     "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/changing-figure-american-art",
-    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/changing_figure_install_1.jpeg?itok=AE-5A_ez",
+    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/changing_figure_install_1.jpeg?itok=12or-E0a",
     "description": null,
     "school_id": "hood",
-    "scraped_at": "2026-11-14T13:33:57Z",
+    "scraped_at": "2026-12-01T02:22:13Z",
     "id": "hood-the-changing-figure-in-american-art"
   },
   {
@@ -356,11 +334,44 @@
     "start_date": null,
     "end_date": null,
     "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/holding-knowledge",
-    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/tenenbaum_install_1.jpeg?itok=PYCT323m",
+    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/tenenbaum_install_1.jpeg?itok=bK-xZkg-",
     "description": null,
     "school_id": "hood",
-    "scraped_at": "2026-11-14T13:33:57Z",
+    "scraped_at": "2026-12-01T02:22:13Z",
     "id": "hood-holding-knowledge-the-tenenbaum-family-collection"
+  },
+  {
+    "title": "Community and Exile: Artists in Paris, 1910\u20131939",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/community-and-exile",
+    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/community_and_exile_installation_1_0.jpeg?itok=9TfZkCFI",
+    "description": null,
+    "school_id": "hood",
+    "scraped_at": "2026-12-01T02:22:13Z",
+    "id": "hood-community-and-exile-artists-in-paris-1910-1939"
+  },
+  {
+    "title": "Always Already: Abstraction in the United States",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/always-already",
+    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/always_already_install-16x9-photo_by_rob_strong_0.jpg?itok=lQrFZ5VJ",
+    "description": null,
+    "school_id": "hood",
+    "scraped_at": "2026-12-01T02:22:13Z",
+    "id": "hood-always-already-abstraction-in-the-united-states"
+  },
+  {
+    "title": "From Mastodon to Mosaic: Building an Academic Art Collection in America",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/mastodon-mosaic",
+    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/mastodon_to_mosaic_install1_photo_by_rob_strong_16x9.jpg?itok=W7ZsHJlc",
+    "description": null,
+    "school_id": "hood",
+    "scraped_at": "2026-12-01T02:22:13Z",
+    "id": "hood-from-mastodon-to-mosaic-building-an-academic-art-collection-in-america"
   },
   {
     "title": "Eve Biddle: Wonderlands",
@@ -370,51 +381,40 @@
     "image_url": "https://www.portlandmuseum.org/wp-content/uploads/2026/01/2025.37.2_pm_crop-scaled.avif",
     "description": null,
     "school_id": "pma",
-    "scraped_at": "2026-11-14T13:33:58Z",
+    "scraped_at": "2026-12-01T02:22:14Z",
     "id": "pma-eve-biddle-wonderlands"
   },
   {
-    "title": "Spotlight: The Wyeths",
+    "title": "Spotlight: The\u00a0Wyeths",
     "start_date": null,
     "end_date": "2027-05-16",
     "url": "https://www.portlandmuseum.org/exhibitions/spotlight-the-wyeths/",
     "image_url": "https://www.portlandmuseum.org/wp-content/uploads/2026/10/EX9.2026.2.1_crop2-Large.avif",
     "description": null,
     "school_id": "pma",
-    "scraped_at": "2026-11-14T13:33:58Z",
+    "scraped_at": "2026-12-01T02:22:14Z",
     "id": "pma-spotlight-the-wyeths"
   },
   {
-    "title": "Sascha Braunig: Wrist Painter",
+    "title": "Sascha Braunig: Wrist\u00a0Painter",
     "start_date": null,
     "end_date": "2027-03-14",
     "url": "https://www.portlandmuseum.org/exhibitions/sascha-braunig-wrist-painter/",
     "image_url": "https://www.portlandmuseum.org/wp-content/uploads/2026/03/Warm-Leatherette_EX5.2026.13-scaled.avif",
     "description": null,
     "school_id": "pma",
-    "scraped_at": "2026-11-14T13:33:58Z",
+    "scraped_at": "2026-12-01T02:22:14Z",
     "id": "pma-sascha-braunig-wrist-painter"
   },
   {
-    "title": "Jared Lank: Bay of Herons",
-    "start_date": null,
-    "end_date": "2026-11-29",
-    "url": "https://www.portlandmuseum.org/exhibitions/jared-lank-bay-of-herons/",
-    "image_url": "https://www.portlandmuseum.org/wp-content/uploads/2026/01/Jared-Lank-Bay-of-Herons-Still-3.avif",
-    "description": null,
-    "school_id": "pma",
-    "scraped_at": "2026-11-14T13:33:58Z",
-    "id": "pma-jared-lank-bay-of-herons"
-  },
-  {
-    "title": "Passages in American Art",
+    "title": "Passages in American\u00a0Art",
     "start_date": null,
     "end_date": "2027-01-01",
     "url": "https://www.portlandmuseum.org/exhibitions/passages-in-american-art/",
     "image_url": "https://www.portlandmuseum.org/wp-content/uploads/2025/10/PMA2023-4931.webp",
     "description": null,
     "school_id": "pma",
-    "scraped_at": "2026-11-14T13:33:58Z",
+    "scraped_at": "2026-12-01T02:22:14Z",
     "id": "pma-passages-in-american-art"
   },
   {
@@ -425,62 +425,194 @@
     "image_url": "https://www.portlandmuseum.org/wp-content/uploads/2026/09/EX7.2026.2.1-Large.avif",
     "description": null,
     "school_id": "pma",
-    "scraped_at": "2026-11-14T13:33:58Z",
+    "scraped_at": "2026-12-01T02:22:14Z",
     "id": "pma-holding-the-light-contemporary-wabanaki-photography"
   },
   {
-    "title": "Making A Mark: The Bruce Brown Print Collection At The PMA",
+    "title": "Making A Mark: The Bruce Brown Print Collection At The\u00a0PMA",
     "start_date": null,
     "end_date": null,
     "url": "https://www.portlandmuseum.org/exhibitions/making-a-mark-the-bruce-brown-print-collection-at-the-pma/",
     "image_url": "https://www.portlandmuseum.org/wp-content/uploads/2026/10/2005.47.4-scaled.avif",
     "description": null,
     "school_id": "pma",
-    "scraped_at": "2026-11-14T13:33:58Z",
+    "scraped_at": "2026-12-01T02:22:14Z",
     "id": "pma-making-a-mark-the-bruce-brown-print-collection-at-the-pma"
   },
   {
-    "title": "Drawn to Story",
+    "title": "Drawn to\u00a0Story",
     "start_date": null,
     "end_date": null,
     "url": "https://www.portlandmuseum.org/exhibitions/drawn-to-story/",
     "image_url": "https://www.portlandmuseum.org/wp-content/uploads/2026/10/BarbaraCooney_2000.17.1.18-scaled.avif",
     "description": null,
     "school_id": "pma",
-    "scraped_at": "2026-11-14T13:33:58Z",
+    "scraped_at": "2026-12-01T02:22:14Z",
     "id": "pma-drawn-to-story"
   },
   {
-    "title": "Bold and Brilliant: The Rise of Black American Magazines, 1930–1970",
+    "title": "Bold and Brilliant: The Rise of Black American Magazines, 1930\u20131970",
     "start_date": null,
     "end_date": null,
     "url": "https://www.portlandmuseum.org/exhibitions/bold-and-brilliant-the-rise-of-black-american-magazines-1930-1970/",
     "image_url": "https://www.portlandmuseum.org/wp-content/uploads/2026/10/Brathwaite_CouplesEmbrace.avif",
     "description": null,
     "school_id": "pma",
-    "scraped_at": "2026-11-14T13:33:58Z",
+    "scraped_at": "2026-12-01T02:22:14Z",
     "id": "pma-bold-and-brilliant-the-rise-of-black-american-magazines-1930-1970"
+  },
+  {
+    "title": "Andrew Wyeth: Human Nature",
+    "start_date": null,
+    "end_date": "2027-03-21",
+    "url": "https://www.farnsworthmuseum.org/exhibition/andrew-wyeth-human-nature/",
+    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/182414/siri-web-718x540.jpg",
+    "description": null,
+    "school_id": "farnsworth",
+    "scraped_at": "2026-12-01T02:22:15Z",
+    "id": "farnsworth-andrew-wyeth-human-nature"
+  },
+  {
+    "title": "Shifting Vision: Joel Babb\u2019s Painted Universe",
+    "start_date": null,
+    "end_date": "2027-01-31",
+    "url": "https://www.farnsworthmuseum.org/exhibition/shifting-vision-joel-babbs-painted-universe/",
+    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/111881/Exhibition-Tile-Joel-Babb-718x540.jpg",
+    "description": null,
+    "school_id": "farnsworth",
+    "scraped_at": "2026-12-01T02:22:15Z",
+    "id": "farnsworth-shifting-vision-joel-babb-s-painted-universe"
+  },
+  {
+    "title": "By Design: The Worlds of Betsy James Wyeth",
+    "start_date": null,
+    "end_date": "2026-12-31",
+    "url": "https://www.farnsworthmuseum.org/exhibition/by-design-the-worlds-of-betsy-james-wyeth/",
+    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/111550/Her-room-718x540.jpg",
+    "description": null,
+    "school_id": "farnsworth",
+    "scraped_at": "2026-12-01T02:22:15Z",
+    "id": "farnsworth-by-design-the-worlds-of-betsy-james-wyeth"
+  },
+  {
+    "title": "Maine: A Force within American Art (1890\u20132026)",
+    "start_date": null,
+    "end_date": "2027-01-03",
+    "url": "https://www.farnsworthmuseum.org/exhibition/maine-a-force-within-american-art-1890-2026/",
+    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/110612/MAINE-A-Force-Within-American-Art-callout-718x540.jpg",
+    "description": null,
+    "school_id": "farnsworth",
+    "scraped_at": "2026-12-01T02:22:15Z",
+    "id": "farnsworth-maine-a-force-within-american-art-1890-2026"
+  },
+  {
+    "title": "In Focus: Early American Art",
+    "start_date": null,
+    "end_date": "2027-12-31",
+    "url": "https://www.farnsworthmuseum.org/exhibition/in-focus-early-american-art/",
+    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/111554/Fitz-Henry-Lane-small-718x540.jpg",
+    "description": null,
+    "school_id": "farnsworth",
+    "scraped_at": "2026-12-01T02:22:15Z",
+    "id": "farnsworth-in-focus-early-american-art"
+  },
+  {
+    "title": "Farnsworth Mural Project: James Prosek",
+    "start_date": null,
+    "end_date": "2027-05-02",
+    "url": "https://www.farnsworthmuseum.org/exhibition/farnsworth-mural-project-james-prosek/",
+    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/111553/james-prosek-718x540.jpg",
+    "description": null,
+    "school_id": "farnsworth",
+    "scraped_at": "2026-12-01T02:22:15Z",
+    "id": "farnsworth-farnsworth-mural-project-james-prosek"
+  },
+  {
+    "title": "Painting Maine: N.C. Wyeth, George Bellows, and Friends",
+    "start_date": "2027-02-06",
+    "end_date": "2028-01-02",
+    "url": "https://www.farnsworthmuseum.org/exhibition/painting-maine-n-c-wyeth-george-bellows-and-friends/",
+    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/184446/nc-wyeth-tile-718x540.jpg",
+    "description": null,
+    "school_id": "farnsworth",
+    "scraped_at": "2026-12-01T02:22:15Z",
+    "id": "farnsworth-painting-maine-n-c-wyeth-george-bellows-and-friends"
+  },
+  {
+    "title": "In Focus: Recent Acquisitions",
+    "start_date": "2027-02-06",
+    "end_date": "2028-01-02",
+    "url": "https://www.farnsworthmuseum.org/exhibition/in-focus-recent-acquisitions/",
+    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/184672/recent-ac-tessa-greene-tile-718x540.jpg",
+    "description": null,
+    "school_id": "farnsworth",
+    "scraped_at": "2026-12-01T02:22:15Z",
+    "id": "farnsworth-in-focus-recent-acquisitions"
+  },
+  {
+    "title": "Glen Baldridge: Lengthening Daze | Momentum 2027",
+    "start_date": "2027-02-20",
+    "end_date": "2027-10-03",
+    "url": "https://www.farnsworthmuseum.org/exhibition/glen-baldridge-lengthening-daze-momentum-2027/",
+    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/184465/glen-baldridge-tile-718x540.jpg",
+    "description": null,
+    "school_id": "farnsworth",
+    "scraped_at": "2026-12-01T02:22:15Z",
+    "id": "farnsworth-glen-baldridge-lengthening-daze-momentum-2027"
+  },
+  {
+    "title": "Snow Hill: Andrew Wyeth and Sarah McRae Morton",
+    "start_date": "2027-04-03",
+    "end_date": "2027-10-24",
+    "url": "https://www.farnsworthmuseum.org/exhibition/snow-hill-andrew-wyeth-and-sarah-mcrae-morton/",
+    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/183723/Exhibition-Tile-718x540.jpg",
+    "description": null,
+    "school_id": "farnsworth",
+    "scraped_at": "2026-12-01T02:22:15Z",
+    "id": "farnsworth-snow-hill-andrew-wyeth-and-sarah-mcrae-morton"
+  },
+  {
+    "title": "Layered Terrain: Art in the Atlantic Northeast, 1890-1940",
+    "start_date": "2027-05-01",
+    "end_date": "2027-09-06",
+    "url": "https://www.farnsworthmuseum.org/exhibition/layered-terrain-art-in-atlantic-canada-1890-1940/",
+    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/183654/exhibition-selection-layeredterrain-718x540.jpg",
+    "description": null,
+    "school_id": "farnsworth",
+    "scraped_at": "2026-12-01T02:22:15Z",
+    "id": "farnsworth-layered-terrain-art-in-the-atlantic-northeast-1890-1940"
+  },
+  {
+    "title": "Farnsworth Mural Project: Carly Glovinski",
+    "start_date": "2027-05-29",
+    "end_date": "2029-04-29",
+    "url": "https://www.farnsworthmuseum.org/exhibition/farnsworth-mural-project-carly-glovinski/",
+    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/183786/glovinski-tile-718x540.jpg",
+    "description": null,
+    "school_id": "farnsworth",
+    "scraped_at": "2026-12-01T02:22:15Z",
+    "id": "farnsworth-farnsworth-mural-project-carly-glovinski"
   },
   {
     "title": "Maverick Kings",
     "start_date": null,
     "end_date": "2026-12-06",
     "url": "https://www.mfa.org/exhibition/maverick-kings",
-    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-07/Maverick-Kings_Signature_16x9_Hatshepsut.jpg?itok=dmCTuslX",
+    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-07/Maverick-Kings_Signature_16x9_Hatshepsut.jpg?itok=eOXu6jGl",
     "description": null,
     "school_id": "mfa-boston",
-    "scraped_at": "2026-11-14T13:34:07Z",
+    "scraped_at": "2026-12-01T02:22:17Z",
     "id": "mfa-boston-maverick-kings"
   },
   {
-    "title": "Picasso, Miró, Dalí: Unbound",
+    "title": "Picasso, Mir\u00f3, Dal\u00ed: Unbound",
     "start_date": null,
     "end_date": "2027-01-24",
     "url": "https://www.mfa.org/exhibition/picasso-miro-dali-unbound",
-    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-04/SC459814_16x9.jpg?itok=kACycdGY",
+    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-04/SC459814_16x9.jpg?itok=Q6RsNX0Q",
     "description": null,
     "school_id": "mfa-boston",
-    "scraped_at": "2026-11-14T13:34:07Z",
+    "scraped_at": "2026-12-01T02:22:17Z",
     "id": "mfa-boston-picasso-mir-dal-unbound"
   },
   {
@@ -488,43 +620,54 @@
     "start_date": null,
     "end_date": "2027-01-18",
     "url": "https://www.mfa.org/exhibition/suzanne-jackson-what-is-love",
-    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-08/SC518069_16x9_2%20%281%29.jpg?itok=TyQVXG_f",
+    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-11/SC518069_1920x1080_16x9.jpg?itok=G2Y_X2Se",
     "description": null,
     "school_id": "mfa-boston",
-    "scraped_at": "2026-11-14T13:34:07Z",
+    "scraped_at": "2026-12-01T02:22:17Z",
     "id": "mfa-boston-suzanne-jackson-what-is-love"
+  },
+  {
+    "title": "Places We Carry",
+    "start_date": null,
+    "end_date": "2027-04-04",
+    "url": "https://www.mfa.org/exhibition/places-we-carry",
+    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-11/Wang_Untitled-2025_16x9.jpg?itok=sfX4D-al",
+    "description": null,
+    "school_id": "mfa-boston",
+    "scraped_at": "2026-12-01T02:22:17Z",
+    "id": "mfa-boston-places-we-carry"
   },
   {
     "title": "Kawada Kikuji: Chizu (The Map)",
     "start_date": null,
     "end_date": "2027-07-18",
     "url": "https://www.mfa.org/exhibition/kawada-kikuji-chizu-the-map",
-    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-07/13_Lucky-Strike-%28Rakkii-Sutoraiku%29_16x9.jpg?itok=fz3SCnPP",
+    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-11/13_Lucky-Strike-Rakkii-Sutoraiku_16x9.jpg?itok=SOFaSoyS",
     "description": null,
     "school_id": "mfa-boston",
-    "scraped_at": "2026-11-14T13:34:07Z",
+    "scraped_at": "2026-12-01T02:22:17Z",
     "id": "mfa-boston-kawada-kikuji-chizu-the-map"
   },
   {
-    "title": "Naoko Matsubara’s Woodblock Worlds",
+    "title": "Naoko Matsubara\u2019s Woodblock Worlds",
     "start_date": null,
     "end_date": "2027-05-16",
     "url": "https://www.mfa.org/exhibition/naoko-matsubaras-woodblock-worlds",
-    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-06/SC509900_16x9.jpg?itok=RORO5AcK",
+    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-11/SC509900_1920x1080_16x9.jpg?itok=Ft5r071e",
     "description": null,
     "school_id": "mfa-boston",
-    "scraped_at": "2026-11-14T13:34:07Z",
+    "scraped_at": "2026-12-01T02:22:17Z",
     "id": "mfa-boston-naoko-matsubara-s-woodblock-worlds"
   },
   {
-    "title": "Öyvind Fahlström: Are You Happy?",
+    "title": "\u00d6yvind Fahlstr\u00f6m: Are You Happy?",
     "start_date": null,
     "end_date": "2027-02-21",
     "url": "https://www.mfa.org/exhibition/oyvind-fahlstrom-are-you-happy",
-    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-08/SC513823_16x9.jpg?itok=E3ZjEdNy",
+    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-11/SC513823_1920x1080_16x9.jpg?itok=MWHtElEO",
     "description": null,
     "school_id": "mfa-boston",
-    "scraped_at": "2026-11-14T13:34:07Z",
+    "scraped_at": "2026-12-01T02:22:17Z",
     "id": "mfa-boston-yvind-fahlstr-m-are-you-happy"
   },
   {
@@ -532,43 +675,32 @@
     "start_date": null,
     "end_date": "2027-06-21",
     "url": "https://www.mfa.org/exhibition/the-banner-project-joiri-minaya",
-    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-06/JM---MFAB-Banner---1a_16x9.jpg?itok=81b2-pvJ",
+    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-11/JM-MFAB-Banner-1a_16x9.jpg?itok=5_dmMSa9",
     "description": null,
     "school_id": "mfa-boston",
-    "scraped_at": "2026-11-14T13:34:07Z",
+    "scraped_at": "2026-12-01T02:22:17Z",
     "id": "mfa-boston-the-banner-project-joiri-minaya"
   },
   {
-    "title": "Donna Ferrato: ‘Living with the Enemy’ and the Power of Women",
+    "title": "Donna Ferrato: \u2018Living with the Enemy\u2019 and the Power of Women",
     "start_date": null,
     "end_date": "2027-02-28",
     "url": "https://www.mfa.org/exhibition/donna-ferrato-living-with-the-enemy-and-the-power-of-women",
-    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-07/SC463868_16x9.jpg?itok=Fie0_55G",
+    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-11/SC463868_1920x1080_16x9.jpg?itok=xcVncZyw",
     "description": null,
     "school_id": "mfa-boston",
-    "scraped_at": "2026-11-14T13:34:07Z",
+    "scraped_at": "2026-12-01T02:22:17Z",
     "id": "mfa-boston-donna-ferrato-living-with-the-enemy-and-the-power-of-women"
-  },
-  {
-    "title": "Reality and Imagination: Rembrandt and the Jews in the Dutch Republic",
-    "start_date": null,
-    "end_date": "2026-11-29",
-    "url": "https://www.mfa.org/exhibition/reality-and-imagination-rembrandt-and-the-jews-in-the-dutch-republic",
-    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2026-06/SC524706_16x9.jpg?itok=UbyBMM6y",
-    "description": null,
-    "school_id": "mfa-boston",
-    "scraped_at": "2026-11-14T13:34:07Z",
-    "id": "mfa-boston-reality-and-imagination-rembrandt-and-the-jews-in-the-dutch-republic"
   },
   {
     "title": "Huntington Avenue Entrance Commission: The Knowledge Keepers",
     "start_date": null,
     "end_date": null,
     "url": "https://www.mfa.org/exhibition/huntington-avenue-entrance-commission-the-knowledge-keepers",
-    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2024-11/knowledge-keepers-sculptures_16x9.jpg?itok=-GULLAdw",
+    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2024-11/knowledge-keepers-sculptures_16x9.jpg?itok=7ibB-Q-5",
     "description": null,
     "school_id": "mfa-boston",
-    "scraped_at": "2026-11-14T13:34:07Z",
+    "scraped_at": "2026-12-01T02:22:17Z",
     "id": "mfa-boston-huntington-avenue-entrance-commission-the-knowledge-keepers"
   },
   {
@@ -576,10 +708,10 @@
     "start_date": null,
     "end_date": null,
     "url": "https://www.mfa.org/exhibition/the-mural-project",
-    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2021-09/SC423904_16x9.jpg?itok=V_GMwAVh",
+    "image_url": "https://d1nn9x4fgzyvn4.cloudfront.net/styles/scaled_562_wide/s3/2021-09/SC423904_16x9.jpg?itok=q6zwvw-4",
     "description": null,
     "school_id": "mfa-boston",
-    "scraped_at": "2026-11-14T13:34:07Z",
+    "scraped_at": "2026-12-01T02:22:17Z",
     "id": "mfa-boston-the-mural-project"
   },
   {
@@ -590,7 +722,7 @@
     "image_url": "https://www.icaboston.org/wp-content/uploads/2025/12/To-My-Best-Friend_Alex-Yudzon_12-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-to-my-best-friend"
   },
   {
@@ -601,18 +733,18 @@
     "image_url": "https://www.icaboston.org/wp-content/uploads/2025/10/Cynthia-Daignault-Valley-9741-lo-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-cynthia-daignault-valley"
   },
   {
-    "title": "Leilah Babirye: Embaga ya Naki ne Naki (Wedding of Naki and Naki)",
+    "title": "Leilah Babirye: Embaga\u00a0ya\u00a0Naki ne Naki (Wedding of Naki and Naki)",
     "start_date": "2026-08-27",
     "end_date": "2027-01-18",
     "url": "https://www.icaboston.org/exhibitions/leilah-babirye/",
     "image_url": "https://www.icaboston.org/wp-content/uploads/2025/05/1A3A3141-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-leilah-babirye-embaga-ya-naki-ne-naki-wedding-of-naki-and-naki"
   },
   {
@@ -623,7 +755,7 @@
     "image_url": "https://www.icaboston.org/wp-content/uploads/2026/10/1A3A4875-Edit_higher-res-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-90-years"
   },
   {
@@ -634,18 +766,18 @@
     "image_url": "https://www.icaboston.org/wp-content/uploads/2026/10/My-ICA-Story-Drawing-view-from-Founders-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-my-ica-story"
   },
   {
-    "title": "90 YEARS — Beyond the Galleries",
+    "title": "90 YEARS \u2014 Beyond the Galleries",
     "start_date": "2026-10-01",
     "end_date": "2027-03-07",
     "url": "https://www.icaboston.org/exhibitions/90-years-beyond-the-galleries/",
     "image_url": "https://www.icaboston.org/wp-content/uploads/2026/10/Almerisa_Collection-11_Chuck-Mayer-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-90-years-beyond-the-galleries"
   },
   {
@@ -656,30 +788,8 @@
     "image_url": "https://www.icaboston.org/wp-content/uploads/2025/07/Art-Wall_Caroline-Monnet_Mel-Taing_1A3A2737-2-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-caroline-monnet-man-made-land"
-  },
-  {
-    "title": "Coloring Book",
-    "start_date": "2026-08-07",
-    "end_date": "2027-05-27",
-    "url": "https://www.icaboston.org/exhibitions/coloring-book/",
-    "image_url": "https://www.icaboston.org/wp-content/uploads/2026/07/Teens_Teen-Gallery_Art-by-Diana-C-from-AFH_IMG_6172_Photo-by-Betsy_sm-scaled-e1784919847750-325x196.jpg",
-    "description": null,
-    "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
-    "id": "ica-boston-coloring-book"
-  },
-  {
-    "title": "Sonder",
-    "start_date": "2026-04-10",
-    "end_date": "2027-02-04",
-    "url": "https://www.icaboston.org/exhibitions/sonder/",
-    "image_url": "https://www.icaboston.org/wp-content/uploads/2025/10/Sonder-Postcard_1-325x196.jpg",
-    "description": null,
-    "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
-    "id": "ica-boston-sonder"
   },
   {
     "title": "The Lives of Things",
@@ -689,19 +799,19 @@
     "image_url": "https://www.icaboston.org/wp-content/uploads/2023/03/rottenbergnonoseknowss31-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-the-lives-of-things"
   },
   {
-    "title": "​​​sweat variant: ​​Okwui Okpokwasili and Peter Born",
+    "title": "\u200b\u200b\u200bsweat variant:\u00a0\u200b\u200bluminous and indiscreet",
     "start_date": "2027-02-11",
     "end_date": "2027-08-01",
     "url": "https://www.icaboston.org/exhibitions/sweat-variant-okwui-okpokwasili-and-peter-born/",
     "image_url": "https://www.icaboston.org/wp-content/uploads/2026/07/mytongueisablade_PS21Chatham_AvaPellor_Select10-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
-    "id": "ica-boston-sweat-variant-okwui-okpokwasili-and-peter-born"
+    "scraped_at": "2026-12-01T02:22:18Z",
+    "id": "ica-boston-sweat-variant-luminous-and-indiscreet"
   },
   {
     "title": "Jennifer Tee",
@@ -711,7 +821,7 @@
     "image_url": "https://www.icaboston.org/wp-content/uploads/2026/04/Tampan-Ship-of-Souls2_A4_2020-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-jennifer-tee"
   },
   {
@@ -722,7 +832,7 @@
     "image_url": "https://www.icaboston.org/wp-content/uploads/2026/03/Brooke-Higher-Res-Celtics-Court-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-brooke-stewart"
   },
   {
@@ -733,30 +843,52 @@
     "image_url": "https://www.icaboston.org/wp-content/uploads/2026/10/BKDZ19SHOW2022_INSTALL_V21_A_1-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-barbara-kruger-no-comment"
   },
   {
-    "title": "“Still growing and blooming”: Betty, George, and Francesca Woodman",
+    "title": "\u201cStill growing and blooming\u201d: Betty, George, and Francesca Woodman",
     "start_date": "2027-04-15",
     "end_date": "2027-09-06",
     "url": "https://www.icaboston.org/exhibitions/still-growing-and-blooming-betty-george-and-francesca-woodman/",
     "image_url": "https://www.icaboston.org/wp-content/uploads/2026/08/1_BW1121_01-1-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-still-growing-and-blooming-betty-george-and-francesca-woodman"
   },
   {
     "title": "Marie Watt: Turtle Island",
     "start_date": "2027-10-14",
-    "end_date": "2028-03-05",
+    "end_date": "2028-02-27",
     "url": "https://www.icaboston.org/exhibitions/marie-watt-turtle-island/",
     "image_url": "https://www.icaboston.org/wp-content/uploads/2026/09/MW_Witness-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-marie-watt-turtle-island"
+  },
+  {
+    "title": "Coloring Book",
+    "start_date": "2026-08-07",
+    "end_date": "2027-05-27",
+    "url": "https://www.icaboston.org/exhibitions/coloring-book/",
+    "image_url": "https://www.icaboston.org/wp-content/uploads/2026/07/Teens_Teen-Gallery_Art-by-Diana-C-from-AFH_IMG_6172_Photo-by-Betsy_sm-scaled-e1784919847750-1022x1024.jpg",
+    "description": null,
+    "school_id": "ica-boston",
+    "scraped_at": "2026-12-01T02:22:18Z",
+    "id": "ica-boston-coloring-book"
+  },
+  {
+    "title": "Sonder",
+    "start_date": "2026-04-10",
+    "end_date": "2027-02-04",
+    "url": "https://www.icaboston.org/exhibitions/sonder/",
+    "image_url": "https://www.icaboston.org/wp-content/uploads/2025/10/Sonder-Postcard_1-735x1024.jpg",
+    "description": null,
+    "school_id": "ica-boston",
+    "scraped_at": "2026-12-01T02:22:18Z",
+    "id": "ica-boston-sonder"
   },
   {
     "title": "An Indigenous Present",
@@ -766,7 +898,7 @@
     "image_url": "https://www.icaboston.org/wp-content/uploads/2024/09/INDIGENOUS_Baker_TB-21281_Knife_River-e1746120820306-325x196.jpg",
     "description": null,
     "school_id": "ica-boston",
-    "scraped_at": "2026-11-14T13:34:08Z",
+    "scraped_at": "2026-12-01T02:22:18Z",
     "id": "ica-boston-an-indigenous-present"
   },
   {
@@ -777,7 +909,7 @@
     "image_url": "https://www.gardnermuseum.org/sites/default/files/styles/4_3_400x_300_focal_point/public/2026-07/fig.104_Plates%20%281%29.jpg?h=b153e67c",
     "description": null,
     "school_id": "gardner",
-    "scraped_at": "2026-11-14T13:34:10Z",
+    "scraped_at": "2026-12-01T02:22:20Z",
     "id": "gardner-the-book-of-esther-in-the-age-of-rembrandt"
   },
   {
@@ -788,7 +920,7 @@
     "image_url": "https://www.gardnermuseum.org/sites/default/files/styles/4_3_400x_300_focal_point/public/2026-07/Esther%20Scroll-The%20Kingdom_2_small_1.jpg?h=a82eb688",
     "description": null,
     "school_id": "gardner",
-    "scraped_at": "2026-11-14T13:34:10Z",
+    "scraped_at": "2026-12-01T02:22:20Z",
     "id": "gardner-michal-rovner-esther-scrolls"
   },
   {
@@ -799,7 +931,7 @@
     "image_url": "https://www.gardnermuseum.org/sites/default/files/styles/4_3_400x_300_focal_point/public/2026-07/Enterance%20lo.jpg?h=a9ba8183",
     "description": null,
     "school_id": "gardner",
-    "scraped_at": "2026-11-14T13:34:10Z",
+    "scraped_at": "2026-12-01T02:22:20Z",
     "id": "gardner-michal-rovner-untitled-night-2016"
   },
   {
@@ -810,7 +942,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/EIMH_Share-FINAL.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-east-india-marine-hall"
   },
   {
@@ -821,7 +953,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/images/exhibition/Ex_Beyondthebroom_1800_SHARE.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-beyond-the-broom-salem-short-films"
   },
   {
@@ -832,7 +964,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Kari-Russell-Pool-and-Marc-Petrovic-3-Birds-Flowers-2001-from-the-series-Banded-Vessels-2001-ongoing.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-studio-glass"
   },
   {
@@ -843,7 +975,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/KnowingNature_QRCodes_1800px_SHARE.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-knowing-nature-stories-of-the-boreal-forest"
   },
   {
@@ -854,7 +986,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Ex_Noguchi_1800_Share.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-isamu-noguchi-i-am-not-a-designer"
   },
   {
@@ -865,7 +997,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Exhibition_WitchTrials1692_Share_1700.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-the-salem-witch-trials-1692"
   },
   {
@@ -876,7 +1008,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Ex_Declaration_1800_SHARE.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-pressing-importance-salem-and-the-declaration-of-independence"
   },
   {
@@ -887,7 +1019,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/20260042_0002_O4.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-salem-gets-dressed"
   },
   {
@@ -898,7 +1030,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Exhibition_AmericanDecorative_SHARE_2_3600px.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-american-art-traditions-transformed"
   },
   {
@@ -909,7 +1041,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Ex_AnilaAghaAlltheFlowers_SHARE_1800.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-anila-quayyum-agha-all-the-flowers-are-for-me"
   },
   {
@@ -920,7 +1052,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/coll_aea_strathallen-wallpaper_mob2.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-asian-export-art"
   },
   {
@@ -931,7 +1063,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Exhibition_BethanyCollinsHymnal_ShareTab_1700px.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-bethany-collins-america-a-hymnal"
   },
   {
@@ -942,7 +1074,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Exhibition_JapaneseArt_Share_1700px.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-japanese-art"
   },
   {
@@ -953,7 +1085,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Ex_KoreanArt_1800_Share.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-yu-kil-chun-gallery-of-korean-art-and-culture"
   },
   {
@@ -964,7 +1096,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Collection_MaritimeArt_1700_01.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-maritime-art"
   },
   {
@@ -975,7 +1107,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Ex_OnThisGround_SHARE_1800.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-on-this-ground-being-and-belonging-in-america"
   },
   {
@@ -986,7 +1118,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/coll_aea_mr-nobody_BG001.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-powerful-figures"
   },
   {
@@ -997,7 +1129,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/blogStoriesAZ_1700_01.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-salem-stories"
   },
   {
@@ -1008,7 +1140,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Maqbool-Fida-M.F.-Husain-Untitled-1986.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-south-asian-art"
   },
   {
@@ -1019,7 +1151,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Blog_PlanningPod_1600_5.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-the-pod"
   },
   {
@@ -1030,7 +1162,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Exhibition_VanessaPlatacis_Share_1700.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-vanessa-platacis-taking-place"
   },
   {
@@ -1041,7 +1173,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/images/exhibition/Ex_OrigamiInspiration_1800_SHARE.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-origami-unfolded"
   },
   {
@@ -1052,7 +1184,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Stars-We-Do-Not-See_SHARE.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-the-stars-we-do-not-see"
   },
   {
@@ -1063,7 +1195,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Ex_DrivingForces_1800_SHARE.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-driving-forces-american-art-and-the-automobile"
   },
   {
@@ -1074,7 +1206,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Exh_Vikings_1800_Share.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-treasures-of-the-viking-age"
   },
   {
@@ -1085,7 +1217,7 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Ex_LegoHouses_JohnWard_1800_Share.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-lego-recreations-of-pems-historic-houses"
   },
   {
@@ -1096,8 +1228,63 @@
     "image_url": "https://s3.us-east-1.amazonaws.com/pem-org/general/Ex_Bootmaker_1800_Share.jpg",
     "description": null,
     "school_id": "pem",
-    "scraped_at": "2026-11-14T13:34:11Z",
+    "scraped_at": "2026-12-01T02:22:21Z",
     "id": "pem-bootmaker-in-residence"
+  },
+  {
+    "title": "Where\u2019s Boston? 50 Years Later",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://bostonathenaeum.org/whats-on/exhibitions/50-years-later-wheres-boston/",
+    "image_url": "https://ml1bu7iavnet.i.optimole.com/w:2560/h:2255/q:mauto/f:best/https://bostonathenaeum.org/wp-content/uploads/2026/06/Manos_Bostonians_B01_D01_01_400-scaled.jpg",
+    "description": null,
+    "school_id": "boston-athenaeum",
+    "scraped_at": "2026-12-01T02:22:23Z",
+    "id": "boston-athenaeum-where-s-boston-50-years-later"
+  },
+  {
+    "title": "Re-Reading Special Collections",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://bostonathenaeum.org/whats-on/exhibitions/reinstallation/",
+    "image_url": "https://ml1bu7iavnet.i.optimole.com/w:766/h:606/q:mauto/f:best/https://bostonathenaeum.org/wp-content/uploads/2025/09/Website-Feature-Feature-766x606-3.jpg",
+    "description": null,
+    "school_id": "boston-athenaeum",
+    "scraped_at": "2026-12-01T02:22:23Z",
+    "id": "boston-athenaeum-re-reading-special-collections"
+  },
+  {
+    "title": "Playing on the Page",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://bostonathenaeum.org/whats-on/exhibitions/playing-on-the-page/",
+    "image_url": "https://ml1bu7iavnet.i.optimole.com/w:766/h:606/q:mauto/f:best/https://bostonathenaeum.org/wp-content/uploads/2026/11/Playing-on-the-Page-Website-Feature-Image.png",
+    "description": null,
+    "school_id": "boston-athenaeum",
+    "scraped_at": "2026-12-01T02:22:23Z",
+    "id": "boston-athenaeum-playing-on-the-page"
+  },
+  {
+    "title": "Edith Johnston: Strange Visitor",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://bostonathenaeum.org/whats-on/exhibitions/edith-johnston-strange-visitor/",
+    "image_url": "https://ml1bu7iavnet.i.optimole.com/w:766/h:606/q:mauto/f:best/https://bostonathenaeum.org/wp-content/uploads/2026/11/EdithJohnstonStrangeVisitor.png",
+    "description": null,
+    "school_id": "boston-athenaeum",
+    "scraped_at": "2026-12-01T02:22:23Z",
+    "id": "boston-athenaeum-edith-johnston-strange-visitor"
+  },
+  {
+    "title": "Beyond Goodnight Moon: The World of Margaret Wise Brown",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://bostonathenaeum.org/whats-on/exhibitions/beyond-goodnight-moon-the-world-of-margaret-wise-brown/",
+    "image_url": "https://ml1bu7iavnet.i.optimole.com/w:766/h:606/q:mauto/f:best/https://bostonathenaeum.org/wp-content/uploads/2026/10/Website-Image-Templates-7.png",
+    "description": null,
+    "school_id": "boston-athenaeum",
+    "scraped_at": "2026-12-01T02:22:23Z",
+    "id": "boston-athenaeum-beyond-goodnight-moon-the-world-of-margaret-wise-brown"
   },
   {
     "title": "Rock Rest",
@@ -1107,7 +1294,7 @@
     "image_url": "https://www.brattleboromuseum.org/wp-content/uploads/2026/08/IMG_7176-scaled-e1787848845315-1024x640.jpg",
     "description": "Dan Snow",
     "school_id": "brattleboro",
-    "scraped_at": "2026-11-14T13:36:35Z",
+    "scraped_at": "2026-12-01T02:22:25Z",
     "id": "brattleboro-rock-rest"
   },
   {
@@ -1118,8 +1305,195 @@
     "image_url": "https://www.brattleboromuseum.org/wp-content/uploads/2026/08/BMACjune242016-242-1024x683.jpg",
     "description": "Bob Boemig",
     "school_id": "brattleboro",
-    "scraped_at": "2026-11-14T13:36:35Z",
+    "scraped_at": "2026-12-01T02:22:25Z",
     "id": "brattleboro-land-lift"
+  },
+  {
+    "title": "The World Sang Through Me",
+    "start_date": "2026-11-14",
+    "end_date": "2027-02-14",
+    "url": "https://www.brattleboromuseum.org/exhibition/the-world-sang-through-me/",
+    "image_url": "https://www.brattleboromuseum.org/wp-content/uploads/2026/07/Pozanti_Chimes-of-Neptune-2025_HP00538PNT_John-Polak-RESIZE-1-e1790444516850-1024x707.jpg",
+    "description": "Hayal Pozanti",
+    "school_id": "brattleboro",
+    "scraped_at": "2026-12-01T02:22:25Z",
+    "id": "brattleboro-the-world-sang-through-me"
+  },
+  {
+    "title": "the story never stops beginning or ending",
+    "start_date": "2026-11-14",
+    "end_date": "2027-03-06",
+    "url": "https://www.brattleboromuseum.org/exhibition/the-story-never-stops-beginning-or-ending/",
+    "image_url": "https://www.brattleboromuseum.org/wp-content/uploads/2026/09/final-mural-everything-LR-1024x375.jpg",
+    "description": "Sara Jimenez",
+    "school_id": "brattleboro",
+    "scraped_at": "2026-12-01T02:22:25Z",
+    "id": "brattleboro-the-story-never-stops-beginning-or-ending"
+  },
+  {
+    "title": "Teach Me How To Hold",
+    "start_date": "2026-11-14",
+    "end_date": "2027-02-14",
+    "url": "https://www.brattleboromuseum.org/exhibition/teach-me-how-to-hold/",
+    "image_url": "https://www.brattleboromuseum.org/wp-content/uploads/2026/08/Condensation-San-Juan-Airport-e1787847071405-1024x640.png",
+    "description": null,
+    "school_id": "brattleboro",
+    "scraped_at": "2026-12-01T02:22:25Z",
+    "id": "brattleboro-teach-me-how-to-hold"
+  },
+  {
+    "title": "Our Listening Hands",
+    "start_date": "2026-11-14",
+    "end_date": "2027-03-06",
+    "url": "https://www.brattleboromuseum.org/exhibition/our-listening-hands-recent-prints-by-the-mokuhanga-sisters/",
+    "image_url": "https://www.brattleboromuseum.org/wp-content/uploads/2026/09/Mia-OThe-Glorious-Line--810x1024.jpg",
+    "description": "Recent Prints by the Mokuhanga Sisters",
+    "school_id": "brattleboro",
+    "scraped_at": "2026-12-01T02:22:25Z",
+    "id": "brattleboro-our-listening-hands"
+  },
+  {
+    "title": "An Invitation to Notice",
+    "start_date": "2026-11-14",
+    "end_date": "2027-04-30",
+    "url": "https://www.brattleboromuseum.org/exhibition/an-invitation-to-notice/",
+    "image_url": "https://www.brattleboromuseum.org/wp-content/uploads/2026/08/Rekindling-36-for-BMAC-1021x1024.jpg",
+    "description": "Margaret Shipman",
+    "school_id": "brattleboro",
+    "scraped_at": "2026-12-01T02:22:25Z",
+    "id": "brattleboro-an-invitation-to-notice"
+  },
+  {
+    "title": "BECORNS",
+    "start_date": "2026-11-14",
+    "end_date": "2027-03-06",
+    "url": "https://www.brattleboromuseum.org/exhibition/becorns/",
+    "image_url": "https://www.brattleboromuseum.org/wp-content/uploads/2026/09/Feeding-Chipmunk.png",
+    "description": null,
+    "school_id": "brattleboro",
+    "scraped_at": "2026-12-01T02:22:25Z",
+    "id": "brattleboro-becorns"
+  },
+  {
+    "title": "Personal Mythologies:Picasso in the 1940s and 50s",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://www.currier.org/all-exhibitions",
+    "image_url": "https://static.wixstatic.com/media/9ff7cc_2585315396bb4a78a77068192d125d4f~mv2.jpg/v1/crop/x_0,y_394,w_4574,h_1429/fill/w_147,h_46,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/685A9777-Edit%20(2).jpg",
+    "description": null,
+    "school_id": "currier",
+    "scraped_at": "2026-12-01T02:22:34Z",
+    "id": "currier-personal-mythologies-picasso-in-the-1940s-and-50s"
+  },
+  {
+    "title": "Danny Lyon:The Bikeriders",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://www.currier.org/all-exhibitions",
+    "image_url": "https://static.wixstatic.com/media/9ff7cc_75e459836d26421b971af8210a1d39ee~mv2.png/v1/crop/x_10,y_110,w_577,h_180/fill/w_60,h_19,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/Route%2012%2C%20Wisconsin_tif.png",
+    "description": null,
+    "school_id": "currier",
+    "scraped_at": "2026-12-01T02:22:34Z",
+    "id": "currier-danny-lyon-the-bikeriders"
+  },
+  {
+    "title": "Together, Apart, Away:Snapshots from the Peter J. Cohen Collection",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://www.currier.org/all-exhibitions",
+    "image_url": "https://static.wixstatic.com/media/9ff7cc_d9a89fdafdb74d988b14dfe82009818a~mv2.jpg/v1/crop/x_0,y_573,w_3060,h_956/fill/w_147,h_46,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/Vernacular%20photos007.jpg",
+    "description": null,
+    "school_id": "currier",
+    "scraped_at": "2026-12-01T02:22:34Z",
+    "id": "currier-together-apart-away-snapshots-from-the-peter-j-cohen-collection"
+  },
+  {
+    "title": "Spray:Jules Olitski in the 1960s",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://www.currier.org/all-exhibitions",
+    "image_url": "https://static.wixstatic.com/media/9ff7cc_f6b4c4e1bf3648a4a876878aacdc5b3b~mv2.jpg/v1/fill/w_147,h_141,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/Jules%20Olitski%2C%20Shoot%2C%201965%2C%20acrylic%20and%20pastel%20on%20canvas%2C%2094%20%C3%97%2098%20inches_%20Currier%20Museum%20o.jpg",
+    "description": null,
+    "school_id": "currier",
+    "scraped_at": "2026-12-01T02:22:34Z",
+    "id": "currier-spray-jules-olitski-in-the-1960s"
+  },
+  {
+    "title": "Painting in Color",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://www.currier.org/all-exhibitions",
+    "image_url": "https://static.wixstatic.com/media/9ff7cc_9c0599dfcb41429ca6678e301bfdbe0d~mv2.jpg/v1/crop/x_548,y_1356,w_923,h_288/fill/w_147,h_46,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/John%20Zurier%2C%20Between%20the%20Waves%2C%202024%2C%20glue-size%20tempera%20on%20linen%2C%2048%20%C3%97%2030%20inches_%20Courtesy.jpg",
+    "description": null,
+    "school_id": "currier",
+    "scraped_at": "2026-12-01T02:22:34Z",
+    "id": "currier-painting-in-color"
+  },
+  {
+    "title": "Frank Lloyd Wright in Manchester: The Histories of the Zimmermans and Kalils",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://www.currier.org/all-exhibitions",
+    "image_url": "https://static.wixstatic.com/media/e26a1f_596dbdf9020945f895476be40ddd304e~mv2.jpg/v1/fill/w_147,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/KH_Office_1_581.jpg",
+    "description": null,
+    "school_id": "currier",
+    "scraped_at": "2026-12-01T02:22:34Z",
+    "id": "currier-frank-lloyd-wright-in-manchester-the-histories-of-the-zimmermans-and-kalils"
+  },
+  {
+    "title": "Embellish Me:Works from the Collection of Norma Canelas Roth and William Roth",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://www.currier.org/all-exhibitions",
+    "image_url": "https://static.wixstatic.com/media/e3ddc0_c6cc3fa8eb0e4bdc9a6a397432d0a09b~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/EmbellishMe-41.jpg",
+    "description": null,
+    "school_id": "currier",
+    "scraped_at": "2026-12-01T02:22:34Z",
+    "id": "currier-embellish-me-works-from-the-collection-of-norma-canelas-roth-and-william-roth"
+  },
+  {
+    "title": "Flourishing:Paintings by Wendy Edwards",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://www.currier.org/all-exhibitions",
+    "image_url": "https://static.wixstatic.com/media/9ff7cc_5d362ec4c1674f62b4c76b643c7060d2~mv2.jpg/v1/fill/w_147,h_164,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/High%20Res_%20Wendy%20Edwards%2C%20FLOURISH%2C%20oil%20on%20canvas%2C%2078%20x%2070%20inches%2C%202019.jpg",
+    "description": null,
+    "school_id": "currier",
+    "scraped_at": "2026-12-01T02:22:34Z",
+    "id": "currier-flourishing-paintings-by-wendy-edwards"
+  },
+  {
+    "title": "Paintings from Tomie dePaola\u2019sFront Porch Tales & North Country Whoppers",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://www.currier.org/all-exhibitions",
+    "image_url": "https://static.wixstatic.com/media/e3ccf6_ff27454b61fb40e083cb83fa88255f18~mv2.jpg/v1/crop/x_1602,y_940,w_998,h_312/fill/w_147,h_46,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2021_40_edited.jpg",
+    "description": null,
+    "school_id": "currier",
+    "scraped_at": "2026-12-01T02:22:34Z",
+    "id": "currier-paintings-from-tomie-depaola-sfront-porch-tales-north-country-whoppers"
+  },
+  {
+    "title": "Nicolas Party and Surrealism:An Artist\u2019s Take on the Movement",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://www.currier.org/all-exhibitions",
+    "image_url": "https://static.wixstatic.com/media/e26a1f_9bfa876ef58f4176914655adef8e0222~mv2.png/v1/fill/w_49,h_34,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/Screenshot%202025-05-04%20at%2012_11_24%E2%80%AFPM.png",
+    "description": null,
+    "school_id": "currier",
+    "scraped_at": "2026-12-01T02:22:34Z",
+    "id": "currier-nicolas-party-and-surrealism-an-artist-s-take-on-the-movement"
+  },
+  {
+    "title": "Ann Agee:Madonna of the Girl Child",
+    "start_date": null,
+    "end_date": null,
+    "url": "https://www.currier.org/all-exhibitions",
+    "image_url": "https://static.wixstatic.com/media/e26a1f_70f8cc3b7b424d30b1e26ce358181ef7~mv2.jpg/v1/fill/w_147,h_55,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/AnnAgee_WebHeader-01-1%20(1).jpg",
+    "description": null,
+    "school_id": "currier",
+    "scraped_at": "2026-12-01T02:22:34Z",
+    "id": "currier-ann-agee-madonna-of-the-girl-child"
   },
   {
     "title": "NBOSS at the Museum",
@@ -1164,225 +1538,5 @@
     "school_id": "bennington",
     "scraped_at": "2026-11-14T13:36:36Z",
     "id": "bennington-across-the-street-historic-bennington"
-  },
-  {
-    "title": "Personal Mythologies:Picasso in the 1940s and 50s",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://www.currier.org/all-exhibitions",
-    "image_url": "https://static.wixstatic.com/media/9ff7cc_2585315396bb4a78a77068192d125d4f~mv2.jpg/v1/crop/x_0,y_394,w_4574,h_1429/fill/w_147,h_46,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/685A9777-Edit%20(2).jpg",
-    "description": null,
-    "school_id": "currier",
-    "scraped_at": "2026-11-14T13:36:37Z",
-    "id": "currier-personal-mythologies-picasso-in-the-1940s-and-50s"
-  },
-  {
-    "title": "Danny Lyon:The Bikeriders",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://www.currier.org/all-exhibitions",
-    "image_url": "https://static.wixstatic.com/media/9ff7cc_75e459836d26421b971af8210a1d39ee~mv2.png/v1/crop/x_10,y_110,w_577,h_180/fill/w_60,h_19,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/Route%2012%2C%20Wisconsin_tif.png",
-    "description": null,
-    "school_id": "currier",
-    "scraped_at": "2026-11-14T13:36:37Z",
-    "id": "currier-danny-lyon-the-bikeriders"
-  },
-  {
-    "title": "Together, Apart, Away:Snapshots from the Peter J. Cohen Collection",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://www.currier.org/all-exhibitions",
-    "image_url": "https://static.wixstatic.com/media/9ff7cc_d9a89fdafdb74d988b14dfe82009818a~mv2.jpg/v1/crop/x_0,y_573,w_3060,h_956/fill/w_147,h_46,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/Vernacular%20photos007.jpg",
-    "description": null,
-    "school_id": "currier",
-    "scraped_at": "2026-11-14T13:36:37Z",
-    "id": "currier-together-apart-away-snapshots-from-the-peter-j-cohen-collection"
-  },
-  {
-    "title": "Spray:Jules Olitski in the 1960s",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://www.currier.org/all-exhibitions",
-    "image_url": "https://static.wixstatic.com/media/9ff7cc_f6b4c4e1bf3648a4a876878aacdc5b3b~mv2.jpg/v1/fill/w_147,h_141,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/Jules%20Olitski%2C%20Shoot%2C%201965%2C%20acrylic%20and%20pastel%20on%20canvas%2C%2094%20%C3%97%2098%20inches_%20Currier%20Museum%20o.jpg",
-    "description": null,
-    "school_id": "currier",
-    "scraped_at": "2026-11-14T13:36:37Z",
-    "id": "currier-spray-jules-olitski-in-the-1960s"
-  },
-  {
-    "title": "Painting in Color",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://www.currier.org/all-exhibitions",
-    "image_url": "https://static.wixstatic.com/media/9ff7cc_9c0599dfcb41429ca6678e301bfdbe0d~mv2.jpg/v1/crop/x_548,y_1356,w_923,h_288/fill/w_147,h_46,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/John%20Zurier%2C%20Between%20the%20Waves%2C%202024%2C%20glue-size%20tempera%20on%20linen%2C%2048%20%C3%97%2030%20inches_%20Courtesy.jpg",
-    "description": null,
-    "school_id": "currier",
-    "scraped_at": "2026-11-14T13:36:37Z",
-    "id": "currier-painting-in-color"
-  },
-  {
-    "title": "Frank Lloyd Wright in Manchester: The Histories of the Zimmermans and Kalils",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://www.currier.org/all-exhibitions",
-    "image_url": "https://static.wixstatic.com/media/e26a1f_596dbdf9020945f895476be40ddd304e~mv2.jpg/v1/fill/w_147,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/KH_Office_1_581.jpg",
-    "description": null,
-    "school_id": "currier",
-    "scraped_at": "2026-11-14T13:36:37Z",
-    "id": "currier-frank-lloyd-wright-in-manchester-the-histories-of-the-zimmermans-and-kalils"
-  },
-  {
-    "title": "Embellish Me:Works from the Collection of Norma Canelas Roth and William Roth",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://www.currier.org/all-exhibitions",
-    "image_url": "https://static.wixstatic.com/media/e3ddc0_c6cc3fa8eb0e4bdc9a6a397432d0a09b~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/EmbellishMe-41.jpg",
-    "description": null,
-    "school_id": "currier",
-    "scraped_at": "2026-11-14T13:36:37Z",
-    "id": "currier-embellish-me-works-from-the-collection-of-norma-canelas-roth-and-william-roth"
-  },
-  {
-    "title": "Flourishing:Paintings by Wendy Edwards",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://www.currier.org/all-exhibitions",
-    "image_url": "https://static.wixstatic.com/media/9ff7cc_5d362ec4c1674f62b4c76b643c7060d2~mv2.jpg/v1/fill/w_147,h_164,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/High%20Res_%20Wendy%20Edwards%2C%20FLOURISH%2C%20oil%20on%20canvas%2C%2078%20x%2070%20inches%2C%202019.jpg",
-    "description": null,
-    "school_id": "currier",
-    "scraped_at": "2026-11-14T13:36:37Z",
-    "id": "currier-flourishing-paintings-by-wendy-edwards"
-  },
-  {
-    "title": "Paintings from Tomie dePaola’sFront Porch Tales & North Country Whoppers",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://www.currier.org/all-exhibitions",
-    "image_url": "https://static.wixstatic.com/media/e3ccf6_ff27454b61fb40e083cb83fa88255f18~mv2.jpg/v1/crop/x_1602,y_940,w_998,h_312/fill/w_147,h_46,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2021_40_edited.jpg",
-    "description": null,
-    "school_id": "currier",
-    "scraped_at": "2026-11-14T13:36:37Z",
-    "id": "currier-paintings-from-tomie-depaola-sfront-porch-tales-north-country-whoppers"
-  },
-  {
-    "title": "Nicolas Party and Surrealism:An Artist’s Take on the Movement",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://www.currier.org/all-exhibitions",
-    "image_url": "https://static.wixstatic.com/media/e26a1f_9bfa876ef58f4176914655adef8e0222~mv2.png/v1/fill/w_49,h_34,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/Screenshot%202025-05-04%20at%2012_11_24%E2%80%AFPM.png",
-    "description": null,
-    "school_id": "currier",
-    "scraped_at": "2026-11-14T13:36:37Z",
-    "id": "currier-nicolas-party-and-surrealism-an-artist-s-take-on-the-movement"
-  },
-  {
-    "title": "Ann Agee:Madonna of the Girl Child",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://www.currier.org/all-exhibitions",
-    "image_url": "https://static.wixstatic.com/media/e26a1f_70f8cc3b7b424d30b1e26ce358181ef7~mv2.jpg/v1/fill/w_147,h_55,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/AnnAgee_WebHeader-01-1%20(1).jpg",
-    "description": null,
-    "school_id": "currier",
-    "scraped_at": "2026-11-14T13:36:37Z",
-    "id": "currier-ann-agee-madonna-of-the-girl-child"
-  },
-  {
-    "title": "Where’s Boston? 50 Years Later",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://bostonathenaeum.org/whats-on/exhibitions/50-years-later-wheres-boston/",
-    "image_url": "https://ml1bu7iavnet.i.optimole.com/w:2560/h:2255/q:mauto/f:best/https://bostonathenaeum.org/wp-content/uploads/2026/06/Manos_Bostonians_B01_D01_01_400-scaled.jpg",
-    "description": null,
-    "school_id": "boston-athenaeum",
-    "scraped_at": "2026-10-10T15:58:29Z",
-    "id": "boston-athenaeum-where-s-boston-50-years-later"
-  },
-  {
-    "title": "Re-Reading Special Collections",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://bostonathenaeum.org/whats-on/exhibitions/reinstallation/",
-    "image_url": "https://ml1bu7iavnet.i.optimole.com/w:766/h:606/q:mauto/f:best/https://bostonathenaeum.org/wp-content/uploads/2025/09/Website-Feature-Feature-766x606-3.jpg",
-    "description": null,
-    "school_id": "boston-athenaeum",
-    "scraped_at": "2026-10-10T15:58:29Z",
-    "id": "boston-athenaeum-re-reading-special-collections"
-  },
-  {
-    "title": "By Design: The Worlds of Betsy James Wyeth",
-    "start_date": null,
-    "end_date": "2026-12-31",
-    "url": "https://www.farnsworthmuseum.org/exhibition/by-design-the-worlds-of-betsy-james-wyeth/",
-    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/111550/Her-room-718x540.jpg",
-    "description": null,
-    "school_id": "farnsworth",
-    "scraped_at": "2026-09-19T13:26:51Z",
-    "id": "farnsworth-by-design-the-worlds-of-betsy-james-wyeth"
-  },
-  {
-    "title": "Maine: A Force within American Art (1890–2026)",
-    "start_date": null,
-    "end_date": "2027-01-03",
-    "url": "https://www.farnsworthmuseum.org/exhibition/maine-a-force-within-american-art-1890-2026/",
-    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/110612/MAINE-A-Force-Within-American-Art-callout-718x540.jpg",
-    "description": null,
-    "school_id": "farnsworth",
-    "scraped_at": "2026-09-19T13:26:51Z",
-    "id": "farnsworth-maine-a-force-within-american-art-1890-2026"
-  },
-  {
-    "title": "In Focus: Early American Art",
-    "start_date": null,
-    "end_date": "2027-12-31",
-    "url": "https://www.farnsworthmuseum.org/exhibition/in-focus-early-american-art/",
-    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/111554/Fitz-Henry-Lane-small-718x540.jpg",
-    "description": null,
-    "school_id": "farnsworth",
-    "scraped_at": "2026-09-19T13:26:51Z",
-    "id": "farnsworth-in-focus-early-american-art"
-  },
-  {
-    "title": "Farnsworth Mural Project: James Prosek",
-    "start_date": null,
-    "end_date": "2027-05-02",
-    "url": "https://www.farnsworthmuseum.org/exhibition/farnsworth-mural-project-james-prosek/",
-    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/111553/james-prosek-718x540.jpg",
-    "description": null,
-    "school_id": "farnsworth",
-    "scraped_at": "2026-09-19T13:26:51Z",
-    "id": "farnsworth-farnsworth-mural-project-james-prosek"
-  },
-  {
-    "title": "Shifting Vision: Joel Babb’s Painted Universe",
-    "start_date": "2026-10-03",
-    "end_date": "2027-01-31",
-    "url": "https://www.farnsworthmuseum.org/exhibition/shifting-vision-joel-babbs-painted-universe/",
-    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/111881/Exhibition-Tile-Joel-Babb-718x540.jpg",
-    "description": null,
-    "school_id": "farnsworth",
-    "scraped_at": "2026-09-19T13:26:51Z",
-    "id": "farnsworth-shifting-vision-joel-babb-s-painted-universe"
-  },
-  {
-    "title": "Andrew Wyeth: Human Nature",
-    "start_date": "2026-11-07",
-    "end_date": "2027-03-21",
-    "url": "https://www.farnsworthmuseum.org/exhibition/andrew-wyeth-human-nature/",
-    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/182414/siri-web-718x540.jpg",
-    "description": null,
-    "school_id": "farnsworth",
-    "scraped_at": "2026-09-19T13:26:51Z",
-    "id": "farnsworth-andrew-wyeth-human-nature"
-  },
-  {
-    "title": "Layered Terrain: Art in Atlantic Canada, 1890–1940",
-    "start_date": "2027-05-01",
-    "end_date": "2027-09-26",
-    "url": "https://www.farnsworthmuseum.org/exhibition/layered-terrain-art-in-atlantic-canada-1890-1940/",
-    "image_url": "https://www.farnsworthmuseum.org/wp-content/uploads/fly-images/183654/exhibition-selection-layeredterrain-718x540.jpg",
-    "description": null,
-    "school_id": "farnsworth",
-    "scraped_at": "2026-09-19T13:26:51Z",
-    "id": "farnsworth-layered-terrain-art-in-atlantic-canada-1890-1940"
   }
 ]

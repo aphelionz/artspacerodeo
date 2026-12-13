@@ -154,6 +154,138 @@ FILTER_SCRIPT = """  <script>
   </script>"""
 
 
+def render_page(*, body, current, description, title, updated, script=""):
+    """Wrap a page body in the shared header, nav and footer."""
+    def nav_link(href, label, key):
+        here = ' aria-current="page"' if key == current else ""
+        return f'<a href="{href}"{here}>{label}</a>'
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="{description}" />
+  <title>{title}</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Art Space Rodeo</h1>
+      <p>Museums and college galleries across New England</p>
+      <nav class="site-nav">
+        {nav_link("/", "Exhibitions", "exhibitions")}
+        {nav_link("/opportunities/", "Open Calls", "opportunities")}
+        <a href="https://janetknott.com" target="_blank" rel="noopener noreferrer">Photo Essays by Janet Knott &#8599;</a>
+      </nav>
+    </header>
+    <main>
+{body}
+    </main>
+    <footer>
+      <p>Data last updated: {updated}</p>
+    </footer>
+  </div>
+{script}
+</body>
+</html>
+"""
+
+
+def render_opportunity(op):
+    deadline = date.fromisoformat(op["deadline"])
+    days = (deadline - date.today()).days
+    soon = ' class="opp-soon"' if days <= 7 else ""
+    desc = op.get("description") or ""
+    if len(desc) > 320:
+        desc = desc[:317].rsplit(" ", 1)[0] + "..."
+    meta = []
+    if op.get("new_england"):
+        meta.append('<span class="opp-tag">New England</span>')
+    if op.get("fee"):
+        meta.append(f'<span class="opp-fee">{escape(op["fee"])}</span>')
+    meta.append(f'<a class="opp-source" href="{escape(op["source_url"])}" '
+                f'target="_blank" rel="noopener noreferrer">via ArtSake</a>')
+    region = "ne" if op.get("new_england") else "other"
+    return f"""        <li class="opp" data-region="{region}">
+          <div class="opp-deadline"><span{soon}>{fmt_date(op["deadline"])}</span></div>
+          <div class="opp-body">
+            <h3 class="opp-title"><a href="{escape(op["url"])}" target="_blank" rel="noopener noreferrer">{escape(op["label"])}</a></h3>
+            <p class="opp-desc">{escape(desc)}</p>
+            <p class="opp-meta">{" &middot; ".join(meta)}</p>
+          </div>
+        </li>"""
+
+
+OPPORTUNITY_SCRIPT = """  <script>
+    (() => {
+      const buttons = document.querySelectorAll("#opp-filters .filter-btn");
+      const items = document.querySelectorAll("#opp-list > li");
+      const stats = document.getElementById("opp-stats");
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          buttons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          let visible = 0;
+          items.forEach((li) => {
+            const show = btn.dataset.filter === "all" || li.dataset.region === btn.dataset.filter;
+            li.style.display = show ? "" : "none";
+            if (show) visible++;
+          });
+          stats.textContent = `${visible} open call${visible !== 1 ? "s" : ""}, soonest deadline first`;
+        });
+      });
+    })();
+  </script>"""
+
+
+def build_opportunities(updated):
+    """Render public/opportunities/index.html from data/opportunities.json."""
+    path = os.path.join(DATA, "opportunities.json")
+    if not os.path.exists(path):
+        print("No data/opportunities.json; skipping the Open Calls page")
+        return
+    today = date.today().isoformat()
+    ops = [o for o in json.load(open(path, encoding="utf-8")) if o["deadline"] >= today]
+
+    if ops:
+        listing = f"""    <div class="filters" id="opp-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="ne">New England</button>
+    </div>
+    <p class="stats" id="opp-stats">{len(ops)} open call{"s" if len(ops) != 1 else ""}, soonest deadline first</p>
+    <ul class="opp-list" id="opp-list">
+{chr(10).join(render_opportunity(o) for o in ops)}
+    </ul>"""
+    else:
+        listing = '    <p class="empty-state">No open calls listed right now. Check back next week.</p>'
+
+    body = f"""  <section id="opportunities-section">
+    <h2 class="section-title">Open Calls for Visual Artists</h2>
+    <p class="opp-intro">Juried shows, residencies, fellowships and grants open to visual artists,
+      gathered each week from the Mass Cultural Council's
+      <a href="https://artsake.massculturalcouncil.org/category/call-to-artists/" target="_blank" rel="noopener noreferrer">ArtSake</a>
+      roundups. Always confirm details and fees on the organizer's page before applying.</p>
+{listing}
+  </section>"""
+
+    html = render_page(
+        body=body,
+        current="opportunities",
+        description="Art Space Rodeo &mdash; open calls, residencies and grants for visual artists in New England",
+        title="Open Calls &middot; Art Space Rodeo",
+        updated=updated,
+        script=OPPORTUNITY_SCRIPT if ops else "",
+    )
+    out_dir = os.path.join(OUT, "opportunities")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
+        f.write(html)
+    print(f"Wrote {os.path.join(out_dir, 'index.html')} ({len(ops)} open calls)")
+
+
 def main():
     exhibitions = json.load(open(os.path.join(DATA, "exhibitions.json"), encoding="utf-8"))
     schools = json.load(open(os.path.join(DATA, "schools.json"), encoding="utf-8"))
@@ -178,43 +310,22 @@ def main():
 
     updated = date.today().strftime("%B ") + str(date.today().day) + ", " + str(date.today().year)
 
-    html = f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Art Space Rodeo &mdash; current exhibitions at museums and college galleries across New England" />
-  <title>Art Space Rodeo</title>
-  <link rel="stylesheet" href="/style.css" />
-</head>
-<body>
-  <div class="container">
-    <header>
-      <h1>Art Space Rodeo</h1>
-      <p>Museums and college galleries across New England</p>
-      <nav class="site-nav">
-        <a href="/" aria-current="page">Exhibitions</a>
-        <a href="https://janetknott.com" target="_blank" rel="noopener noreferrer">Photo Essays by Janet Knott &#8599;</a>
-      </nav>
-    </header>
-    <main>
-{body}
-    </main>
-    <footer>
-      <p>Data last updated: {updated}</p>
-    </footer>
-  </div>
-{FILTER_SCRIPT}
-</body>
-</html>
-"""
+    html = render_page(
+        body=body,
+        current="exhibitions",
+        description="Art Space Rodeo &mdash; current exhibitions at museums and college galleries across New England",
+        title="Art Space Rodeo",
+        updated=updated,
+        script=FILTER_SCRIPT,
+    )
 
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
         f.write(html)
     print(f"Wrote {os.path.join(OUT, 'index.html')} "
           f"({len(museums)} museum + {len(colleges)} college exhibitions)")
+
+    build_opportunities(updated)
 
 
 if __name__ == "__main__":

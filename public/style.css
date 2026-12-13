@@ -232,3 +232,76 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+/* Open Calls page */
+.opp-intro {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  max-width: 46rem;
+  margin-bottom: 1.25rem;
+}
+
+.opp-intro a,
+.opp-meta a {
+  color: inherit;
+}
+
+.opp-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.opp {
+  display: grid;
+  grid-template-columns: 7rem 1fr;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.opp-deadline {
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.opp-soon {
+  color: var(--state-ma);
+}
+
+.opp-title {
+  font-size: 1rem;
+  margin: 0 0 0.25rem;
+}
+
+.opp-title a {
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.opp-title a:hover {
+  text-decoration: underline;
+}
+
+.opp-desc {
+  font-size: 0.875rem;
+  margin: 0 0 0.375rem;
+}
+
+.opp-meta {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.opp-tag {
+  color: var(--fg);
+}
+
+@media (max-width: 600px) {
+  .opp {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}

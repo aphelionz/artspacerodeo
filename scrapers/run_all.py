@@ -4,9 +4,7 @@
 from __future__ import annotations
 
 import json
-import os
 import sys
-import tempfile
 import time
 from collections import Counter
 from datetime import datetime
@@ -14,6 +12,9 @@ from pathlib import Path
 
 # Add project root to path so imports work
 sys.path.insert(0, str(Path(__file__).parent.parent))
+
+from scrapers.base import write_json
+from scrapers.opportunities import run as opportunities
 
 # College galleries
 from scrapers.schools.bowdoin import BowdoinScraper
@@ -111,24 +112,6 @@ def report_drops(previous: Counter, current: Counter) -> list[str]:
     return warnings
 
 
-def write_json(path: Path, data: list[dict]) -> None:
-    """Write JSON via a temp file and atomic rename.
-
-    Writing in place would truncate the existing file before the new
-    contents land, so a crash mid-write would destroy the only good copy.
-    """
-    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=path.name, suffix=".tmp")
-    try:
-        with os.fdopen(fd, "w") as f:
-            json.dump(data, f, indent=2)
-            f.flush()
-            os.fsync(f.fileno())
-        os.replace(tmp, path)
-    except BaseException:
-        Path(tmp).unlink(missing_ok=True)
-        raise
-
-
 def main():
     print("Scraping gallery exhibitions...\n")
     all_exhibitions = []
@@ -162,6 +145,8 @@ def main():
         for line in warnings:
             print(f"  {line}")
         print("  Check whether the site changed and the selectors went stale.")
+
+    opportunities.main()
 
 
 if __name__ == "__main__":

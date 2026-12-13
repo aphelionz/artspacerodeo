@@ -4,7 +4,9 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
+import tempfile
 import time
 from datetime import datetime
 from pathlib import Path
@@ -19,6 +21,24 @@ except ImportError:
 
 
 DATA_DIR = Path(__file__).parent.parent / "data"
+
+
+def write_json(path: Path, data: list[dict]) -> None:
+    """Write JSON via a temp file and atomic rename.
+
+    Writing in place would truncate the existing file before the new
+    contents land, so a crash mid-write would destroy the only good copy.
+    """
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=path.name, suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w") as f:
+            json.dump(data, f, indent=2)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, path)
+    except BaseException:
+        Path(tmp).unlink(missing_ok=True)
+        raise
 
 
 class BaseScraper:

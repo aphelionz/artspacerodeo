@@ -1,51 +1,5 @@
 [
   {
-    "label": "Call for Art",
-    "description": "The Cape Cod Museum of Art is accepting entries for their Annual Members\u2019 Juried Exhibition: The Present of Presence: Live the Moment . Current members may submit up to five (5) artworks. Entry fees are as follows: $20 for the first artwork, $10 for each additional artwork (up to four more).",
-    "deadline": "2026-12-14",
-    "deadline_text": "December 14, 2026",
-    "fee": "$20 fee",
-    "disciplines": [
-      "visual"
-    ],
-    "new_england": true,
-    "url": "https://www.ccmoa.org/events/call-for-entry-present-of-presence",
-    "source": "artsake",
-    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-backside/",
-    "posted": "2026-12-09"
-  },
-  {
-    "label": "2027-2028 Writing Fellowship",
-    "description": "The Fine Arts Work Center in Provincetown has supported emerging writers and artists for over 50 years, granting 10 annual fellowships to writers and 10 annual fellowships to visual artists for a seven-month residency that runs from October 1 \u2013 April 30. Fellows, who are selected through a rigorous jury process, are awarded a $1,300 monthly stipend, private accommodations on the grounds of The Fine Arts Work Center, as well as a $1,000 exit stipend to support relocation at the end of the Fellowship. Fee (USD): $65.00.",
-    "deadline": "2026-12-15",
-    "deadline_text": "December 15, 2026",
-    "fee": "$65 fee",
-    "disciplines": [
-      "visual",
-      "writing"
-    ],
-    "new_england": true,
-    "url": "https://fawc.slideroom.com/#/login/program/91422",
-    "source": "artsake",
-    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-backside/",
-    "posted": "2026-12-09"
-  },
-  {
-    "label": "Call to Undergraduate Student Artists",
-    "description": "Arts Worcester is accepting entries for the Twenty-Third Annual College Show, a juried exhibition open to all undergraduate college students studying at any Massachusetts college or university, in any major. This year\u2019s selections will be made by juror Viera Levitt, Gallery Director at UMass Dartmouth.",
-    "deadline": "2026-12-16",
-    "deadline_text": "December 16, 2026, 11:59 PM",
-    "fee": null,
-    "disciplines": [
-      "visual"
-    ],
-    "new_england": true,
-    "url": "https://artsworcester.org/exhibition/the-twenty-third-annual-college-show/",
-    "source": "artsake",
-    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-quoth-the-raven/",
-    "posted": "2026-10-27"
-  },
-  {
     "label": "Public Art Call for Boston-Based Artists",
     "description": "The Triennial\u2019s Public Art Accelerator returns with an open call for three experienced Greater Boston-based artists to be part of Cohort Ten of the Accelerator and the next Triennial in 2028. Workshops will run from March\u2014June 2027 and will culminate in the inclusion of artist-driven proposals within the Triennial 2028 exhibition, set to open May 2028.",
     "deadline": "2026-12-20",
@@ -92,18 +46,18 @@
   },
   {
     "label": "Call to Women Artists",
-    "description": "In honor of Women\u2019s History Month, the Women\u2019s Caucus for Art/NH Chapter invites women-identifying artists from NH, VT, ME, and MA to submit artwork exploring women\u2019s shared histories and connections for the exhibition, We Belong to One Another: Shared Histories .",
+    "description": "In honor of Women\u2019s History Month, the Women\u2019s Caucus for Art\u2019s New Hampshire Chapter (WCA/NH) is inviting women-identifying artists from NH, VT, ME, and MA to submit artwork for We Belong to One Another: Shared Histories , an exhibition at Kimball Jenkins Estate in Concord, NH. Artists are encouraged to interpret the theme broadly and creatively. They welcome diverse perspectives and artistic approaches, including both existing and newly created work. Connections to the theme may be personal, historical, direct, subtle, or entirely unexpected. Entry Fee (up to three artworks): $20 for current WCA members residing in NH, VT, MA, ME; $35 for non-members (Female-Identifying Artists living in NH, VT, MA, ME).",
     "deadline": "2027-01-04",
-    "deadline_text": "January 4, 2027",
-    "fee": null,
+    "deadline_text": "January 4, 2027 at 11:59 EST",
+    "fee": "$20 fee",
     "disciplines": [
       "visual"
     ],
     "new_england": true,
     "url": "https://www.wcanh.org/exhibitions/calls-for-entry/",
     "source": "artsake",
-    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-backside/",
-    "posted": "2026-12-09"
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-angles/",
+    "posted": "2026-12-15"
   },
   {
     "label": "Capacity-Building Cohort for Worcester-based Artists",
@@ -134,6 +88,36 @@
     "source": "artsake",
     "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-backside/",
     "posted": "2026-12-09"
+  },
+  {
+    "label": "Sculptors Grant",
+    "description": "Each year the Virginia A. Groot Foundation offers three grants to artists who have exceptional talent and demonstrated ability in ceramic sculpture or sculpture of diverse mediums.",
+    "deadline": "2027-01-09",
+    "deadline_text": "January 9, 2027",
+    "fee": null,
+    "disciplines": [
+      "visual"
+    ],
+    "new_england": false,
+    "url": "https://www.virginiaagrootfoundation.org/grants/",
+    "source": "artsake",
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-angles/",
+    "posted": "2026-12-15"
+  },
+  {
+    "label": "Artist Residency",
+    "description": "The Sharpe-Walentas Studio Program awards rent-free non-living studio space to 17 visual artists for year-long residencies in DUMBO, Brooklyn.",
+    "deadline": "2027-01-14",
+    "deadline_text": "January 14, 2027",
+    "fee": null,
+    "disciplines": [
+      "visual"
+    ],
+    "new_england": false,
+    "url": "https://www.thestudioprogram.com/apply",
+    "source": "artsake",
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-angles/",
+    "posted": "2026-12-15"
   },
   {
     "label": "Ucross \u2013 Fall 2027 Artist Fellowships",
@@ -181,18 +165,19 @@
     "posted": "2026-11-10"
   },
   {
-    "label": "Call to Artists",
-    "description": "The Cape Cod Museum of Art is accepting entries for their international juried exhibition Positive Correlations. This International Exhibition will be prominently featured at the Cape Cod Museum of Art in our expansive Hope / McClennen Gallery. All interpretations of the theme Positive Correlations will be considered by our juror, to be announced. The juror will award three monetary prizes: $500, $200, and $100. A $25 fee will be collected for each artwork submitted. Please be sure to include all your artwork submissions (maximum of five (5) artworks) in one application, as you will not be allowed to submit more than one application.",
+    "label": "Call for Art",
+    "description": "The Cape Cod Art Museum is accepting entries for Positive Correlations, International Juried Exhibition. Artwork(s) may be any size, although final selection and installation will be subject to available gallery space. The exhibition is open to traditional and unconventional 2D and 3D media, including painting, drawing, sculpture, photography, textiles, multimedia, digital art, and video. Fees: Each artist may submit one (1) artwork, with a maximum of five (5) artworks per artist. A $25 non-refundable entry fee is required for each artwork and must be received before jurying.",
     "deadline": "2027-02-08",
-    "deadline_text": "February 8, 2027, at midnight Eastern Standard Time",
+    "deadline_text": "February 8, 2027",
     "fee": null,
     "disciplines": [
-      "visual"
+      "visual",
+      "film"
     ],
     "new_england": true,
     "url": "https://opportunities.wearecreativewest.org/opportunity/18201/CAFE",
     "source": "artsake",
-    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-quoth-the-raven/",
-    "posted": "2026-10-27"
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-angles/",
+    "posted": "2026-12-15"
   }
 ]

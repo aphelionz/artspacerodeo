@@ -1,20 +1,5 @@
 [
   {
-    "label": "Public Art Call for Boston-Based Artists",
-    "description": "The Triennial\u2019s Public Art Accelerator returns with an open call for three experienced Greater Boston-based artists to be part of Cohort Ten of the Accelerator and the next Triennial in 2028. Workshops will run from March\u2014June 2027 and will culminate in the inclusion of artist-driven proposals within the Triennial 2028 exhibition, set to open May 2028.",
-    "deadline": "2026-12-20",
-    "deadline_text": "December 20, 2026 at 11:59 PM EST",
-    "fee": null,
-    "disciplines": [
-      "visual"
-    ],
-    "new_england": true,
-    "url": "https://www.thetriennial.org/open-call",
-    "source": "artsake",
-    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-reaching-higher/",
-    "posted": "2026-11-10"
-  },
-  {
     "label": "Printmaking Residency",
     "description": "Zea Mays Printmaking is currently accepting applications for their subsidized fellowship for a 2-week residency in their state-of-the-art green printmaking studio ($2200 value). Seeking artists with experience in printmaking and a vision of a project to begin or continue at Zea Mays Printmaking. Artists who work in etching, photopolymer, screen printing, monotype, relief, paper or polyester plate lithography or any combination of these media are welcome. Applicants can apply as individual artists, or as a collaborating pair.",
     "deadline": "2026-12-31",
@@ -135,6 +120,21 @@
     "posted": "2026-12-09"
   },
   {
+    "label": "Call for Art",
+    "description": "Spark Newton invites artists to submit original 2D designs (including photography) for Celebrate Newton Banners Phase II, bringing bold 30\u201dx 60\u201d vinyl light-pole banners to Newton\u2019s 13 village centers and major thoroughfares in April 2027. Designs should celebrate Newton\u2019s history, diverse cultures, landmarks, and natural beauty. One selected artist receives a $300 honorarium per chosen design (up to $900 for three banners).",
+    "deadline": "2027-01-20",
+    "deadline_text": "January 20, 2027",
+    "fee": null,
+    "disciplines": [
+      "visual"
+    ],
+    "new_england": false,
+    "url": "https://sparknewton.org/public-art/2027-celebrate-newton/",
+    "source": "artsake",
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-tweeting/",
+    "posted": "2026-12-22"
+  },
+  {
     "label": "Artist-in-Residence Program",
     "description": "Applications are officially open for the 10th year of the Community Artist-in-Residence Program at New Bedford Whaling National Historical Park\u2014produced in partnership with New Bedford Creative at the NBEDC and UMass Dartmouth\u2019s College of Visual and Performing Arts. Residency Terms: April\u2013June, July\u2013September, and October\u2013December 2027. Artist Support: $2,500 stipend, up to $250 in supplies, dedicated studio/exhibition space, and promotional support.",
     "deadline": "2027-01-25",
@@ -165,6 +165,51 @@
     "posted": "2026-11-10"
   },
   {
+    "label": "2027 Research Fellowship: Alternative Photo Intaglio Processes",
+    "description": "Zea Mays Printmaking is seeking two research fellows with photo intaglio experience for their 2027 Research Fellowship. Fellowship Dates: July 6-31, 2027.",
+    "deadline": "2027-02-01",
+    "deadline_text": "February 1, 2027",
+    "fee": null,
+    "disciplines": [
+      "visual"
+    ],
+    "new_england": false,
+    "url": "https://www.zeamaysprintmaking.com/research-fellowship/",
+    "source": "artsake",
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-tweeting/",
+    "posted": "2026-12-22"
+  },
+  {
+    "label": "Artist Residencies",
+    "description": "MASS MoCA is accepting applications for the Studios at MASS MoCA residency program in North Adams, MA. Cost: $650 per week.",
+    "deadline": "2027-02-01",
+    "deadline_text": "February 1, 2027",
+    "fee": null,
+    "disciplines": [
+      "visual"
+    ],
+    "new_england": false,
+    "url": "https://massmoca.org/studios/",
+    "source": "artsake",
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-tweeting/",
+    "posted": "2026-12-22"
+  },
+  {
+    "label": "Provincetown Artist Residency Fellowship",
+    "description": "Applications are currently being accepted for a 7-Month Arts Residency at the Fine Arts Work Center in Provincetown. They offer a visual art fellowship which includes a $1,300 monthly stipend plus a $1,000 exit stipend, private accommodations, studios for visual artists, and unrestricted time and space to create.",
+    "deadline": "2027-02-07",
+    "deadline_text": "February 7, 2027",
+    "fee": null,
+    "disciplines": [
+      "visual"
+    ],
+    "new_england": true,
+    "url": "https://fawc.org/apply/",
+    "source": "artsake",
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-tweeting/",
+    "posted": "2026-12-22"
+  },
+  {
     "label": "Call for Art",
     "description": "The Cape Cod Art Museum is accepting entries for Positive Correlations, International Juried Exhibition. Artwork(s) may be any size, although final selection and installation will be subject to available gallery space. The exhibition is open to traditional and unconventional 2D and 3D media, including painting, drawing, sculpture, photography, textiles, multimedia, digital art, and video. Fees: Each artist may submit one (1) artwork, with a maximum of five (5) artworks per artist. A $25 non-refundable entry fee is required for each artwork and must be received before jurying.",
     "deadline": "2027-02-08",
@@ -179,5 +224,21 @@
     "source": "artsake",
     "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-angles/",
     "posted": "2026-12-15"
+  },
+  {
+    "label": "Call to Artists",
+    "description": "The Marblehead Arts Association invites artists from around the country to submit their work to their national exhibition, Variations. Artwork for Variations will be juried for acceptance by 3 prestigious judges with cash prizes of $1000, $250, and $100 awarded in each of the categories: Fine Arts: Painting, Drawing, Printmaking, 2-D Mixed Media, Digital Art); Photography: Film, Digital (the artist must make the image); 3D work: Sculpture, Crafts, Jewelry, Fabric, Paper. Fee: Non Member 1st Entry $35, MAA Member $35, Additional Media Fee: $10.",
+    "deadline": "2027-02-22",
+    "deadline_text": "February 22, 2027",
+    "fee": "$35, fee",
+    "disciplines": [
+      "visual",
+      "film"
+    ],
+    "new_england": false,
+    "url": "https://marbleheadarts.org/variations-2027/",
+    "source": "artsake",
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-tweeting/",
+    "posted": "2026-12-22"
   }
 ]

@@ -1485,14 +1485,47 @@
     "id": "currier-ann-agee-madonna-of-the-girl-child"
   },
   {
+    "title": "Always Already: Abstraction in the United States",
+    "start_date": "2025-04-26",
+    "end_date": "2028-03-04",
+    "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/always-already",
+    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/always_already_install-16x9-photo_by_rob_strong_0.jpg?itok=lQrFZ5VJ",
+    "description": null,
+    "scraped_at": "2026-12-28T00:00:00Z",
+    "school_id": "hood",
+    "id": "hood-always-already-abstraction-in-the-united-states"
+  },
+  {
+    "title": "From Mastodon to Mosaic: Building an Academic Art Collection in America",
+    "start_date": "2025-06-14",
+    "end_date": "2027-03-06",
+    "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/mastodon-mosaic",
+    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/mastodon_to_mosaic_install1_photo_by_rob_strong_16x9.jpg?itok=W7ZsHJlc",
+    "description": null,
+    "scraped_at": "2026-12-28T00:00:00Z",
+    "school_id": "hood",
+    "id": "hood-from-mastodon-to-mosaic-building-an-academic-art-collection-in-america"
+  },
+  {
+    "title": "Community and Exile: Artists in Paris, 1910\u20131939",
+    "start_date": "2026-08-08",
+    "end_date": "2027-09-11",
+    "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/community-and-exile",
+    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/community_and_exile_installation_1_0.jpeg?itok=9TfZkCFI",
+    "description": null,
+    "scraped_at": "2026-12-28T00:00:00Z",
+    "school_id": "hood",
+    "id": "hood-community-and-exile-artists-in-paris-1910-1939"
+  },
+  {
     "title": "The Changing Figure in American Art",
-    "start_date": null,
-    "end_date": null,
+    "start_date": "2026-09-26",
+    "end_date": "2027-12-11",
     "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/changing-figure-american-art",
     "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/changing_figure_install_1.jpeg?itok=12or-E0a",
     "description": null,
+    "scraped_at": "2026-12-28T00:00:00Z",
     "school_id": "hood",
-    "scraped_at": "2026-12-12T13:23:57Z",
     "id": "hood-the-changing-figure-in-american-art"
   },
   {
@@ -1502,41 +1535,19 @@
     "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/holding-knowledge",
     "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/tenenbaum_install_1.jpeg?itok=bK-xZkg-",
     "description": null,
+    "scraped_at": "2026-12-28T00:00:00Z",
     "school_id": "hood",
-    "scraped_at": "2026-12-12T13:23:57Z",
     "id": "hood-holding-knowledge-the-tenenbaum-family-collection"
   },
   {
-    "title": "Community and Exile: Artists in Paris, 1910\u20131939",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/community-and-exile",
-    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/community_and_exile_installation_1_0.jpeg?itok=9TfZkCFI",
+    "title": "Asian Art at Dartmouth: Highlights from the Hood Museum of Art",
+    "start_date": "2027-01-09",
+    "end_date": "2027-11-13",
+    "url": "https://hoodmuseum.dartmouth.edu/news/2026/05/hood-museum-will-present-first-major-exhibition-its-asian-art-collection-january-2027",
+    "image_url": null,
     "description": null,
+    "scraped_at": "2026-12-28T00:00:00Z",
     "school_id": "hood",
-    "scraped_at": "2026-12-12T13:23:57Z",
-    "id": "hood-community-and-exile-artists-in-paris-1910-1939"
-  },
-  {
-    "title": "Always Already: Abstraction in the United States",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/always-already",
-    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/always_already_install-16x9-photo_by_rob_strong_0.jpg?itok=lQrFZ5VJ",
-    "description": null,
-    "school_id": "hood",
-    "scraped_at": "2026-12-12T13:23:57Z",
-    "id": "hood-always-already-abstraction-in-the-united-states"
-  },
-  {
-    "title": "From Mastodon to Mosaic: Building an Academic Art Collection in America",
-    "start_date": null,
-    "end_date": null,
-    "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/mastodon-mosaic",
-    "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/mastodon_to_mosaic_install1_photo_by_rob_strong_16x9.jpg?itok=W7ZsHJlc",
-    "description": null,
-    "school_id": "hood",
-    "scraped_at": "2026-12-12T13:23:57Z",
-    "id": "hood-from-mastodon-to-mosaic-building-an-academic-art-collection-in-america"
+    "id": "hood-asian-art-at-dartmouth-highlights-from-the-hood-museum-of-art"
   }
 ]

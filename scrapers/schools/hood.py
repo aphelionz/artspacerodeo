@@ -4,12 +4,85 @@ import re
 
 from scrapers.base import BaseScraper
 
+# Since 2026-12-19 the Hood's site has answered scrapers with a Cloudflare bot
+# challenge (403). While that lasts, scrape() returns this hand-kept list. When
+# the site is readable again, live results win and this only fills in the dates
+# that the Hood's listing page leaves out. Update both when shows change.
+KNOWN_CHECKED = "2026-12-28"
+KNOWN_EXHIBITIONS = [
+    {
+        "title": "Always Already: Abstraction in the United States",
+        "start_date": "2025-04-26",
+        "end_date": "2028-03-04",
+        "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/always-already",
+        "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/always_already_install-16x9-photo_by_rob_strong_0.jpg?itok=lQrFZ5VJ",
+    },
+    {
+        "title": "From Mastodon to Mosaic: Building an Academic Art Collection in America",
+        "start_date": "2025-06-14",
+        "end_date": "2027-03-06",
+        "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/mastodon-mosaic",
+        "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/mastodon_to_mosaic_install1_photo_by_rob_strong_16x9.jpg?itok=W7ZsHJlc",
+    },
+    {
+        "title": "Community and Exile: Artists in Paris, 1910–1939",
+        "start_date": "2026-08-08",
+        "end_date": "2027-09-11",
+        "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/community-and-exile",
+        "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/community_and_exile_installation_1_0.jpeg?itok=9TfZkCFI",
+    },
+    {
+        "title": "The Changing Figure in American Art",
+        "start_date": "2026-09-26",
+        "end_date": "2027-12-11",
+        "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/changing-figure-american-art",
+        "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/changing_figure_install_1.jpeg?itok=12or-E0a",
+    },
+    {
+        "title": "Holding Knowledge: The Tenenbaum Family Collection",
+        "start_date": None,
+        "end_date": None,
+        "url": "https://hoodmuseum.dartmouth.edu/explore/exhibitions/holding-knowledge",
+        "image_url": "https://hoodmuseum.dartmouth.edu/sites/hoodmuseum.prod/files/styles/max_320/public/hoodmuseum/images/exhibition_images/tenenbaum_install_1.jpeg?itok=bK-xZkg-",
+    },
+    {
+        "title": "Asian Art at Dartmouth: Highlights from the Hood Museum of Art",
+        "start_date": "2027-01-09",
+        "end_date": "2027-11-13",
+        "url": "https://hoodmuseum.dartmouth.edu/news/2026/05/hood-museum-will-present-first-major-exhibition-its-asian-art-collection-january-2027",
+        "image_url": None,
+    },
+]
+
 
 class HoodScraper(BaseScraper):
     school_id = "hood"
     exhibitions_url = "https://hoodmuseum.dartmouth.edu/explore/on-view"
 
     def scrape(self):
+        try:
+            live = self.scrape_live()
+            reason = "no exhibitions found on the page"
+        except Exception as e:  # noqa: BLE001 - any fetch failure uses the list
+            live = []
+            reason = str(e)
+
+        if live:
+            known = {ex["url"]: ex for ex in KNOWN_EXHIBITIONS}
+            for ex in live:
+                if not ex["start_date"] and not ex["end_date"] and ex["url"] in known:
+                    ex["start_date"] = known[ex["url"]]["start_date"]
+                    ex["end_date"] = known[ex["url"]]["end_date"]
+            return live
+
+        print(f"  [{self.school_id}] WARNING: live scrape failed ({reason}); "
+              f"using the hand-kept list last checked {KNOWN_CHECKED}")
+        return [
+            {**ex, "description": None, "scraped_at": f"{KNOWN_CHECKED}T00:00:00Z"}
+            for ex in KNOWN_EXHIBITIONS
+        ]
+
+    def scrape_live(self):
         soup = self.fetch()
         exhibitions = []
 

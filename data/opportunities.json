@@ -1,20 +1,5 @@
 [
   {
-    "label": "Printmaking Residency",
-    "description": "Zea Mays Printmaking is currently accepting applications for their subsidized fellowship for a 2-week residency in their state-of-the-art green printmaking studio ($2200 value). Seeking artists with experience in printmaking and a vision of a project to begin or continue at Zea Mays Printmaking. Artists who work in etching, photopolymer, screen printing, monotype, relief, paper or polyester plate lithography or any combination of these media are welcome. Applicants can apply as individual artists, or as a collaborating pair.",
-    "deadline": "2026-12-31",
-    "deadline_text": "December 31, 2026 at 11:59 PM EST",
-    "fee": null,
-    "disciplines": [
-      "visual"
-    ],
-    "new_england": false,
-    "url": "https://www.zeamaysprintmaking.com/residency-fellowship/",
-    "source": "artsake",
-    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-reaching-higher/",
-    "posted": "2026-11-10"
-  },
-  {
     "label": "Boston Artist-in-Residence Program",
     "description": "Apply to the City Boston\u2019s artist-in-residence program, AiR Boston! This innovative artist residency will bring artists into city government to explore the complex challenges facing Boston through new forms of creative practice, research, and experimentation. Three artists will complete year-long residencies with our colleagues at: The Boston Public Health Commission, The City of Boston Archives, and The Mayor\u2019s Housing Innovation Lab. Each artist will work in partnership with their City of Boston partner and a community-based organization of their choosing to develop projects. These might take the form of a gathering, process, experiment, prototype, performance, publication, civic tool, or something we haven\u2019t imagined yet.",
     "deadline": "2027-01-04",
@@ -90,6 +75,21 @@
     "posted": "2026-12-15"
   },
   {
+    "label": "Watercolorists",
+    "description": "Entries are currently being accepted for the 2027 Annual Signature Members Show at the Guild of Boston Artists. Open to all NEWS Signature Members, one painting per person. Fee: $40.00 per 1 painting.",
+    "deadline": "2027-01-13",
+    "deadline_text": "January 13, 2027",
+    "fee": "$40 fee",
+    "disciplines": [
+      "visual"
+    ],
+    "new_england": true,
+    "url": "https://newenglandwatercolorsociety.org/documents/2027-SMS-Final-Prospectus.pdf",
+    "source": "artsake",
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-bending-backwards/",
+    "posted": "2026-12-29"
+  },
+  {
     "label": "Artist Residency",
     "description": "The Sharpe-Walentas Studio Program awards rent-free non-living studio space to 17 visual artists for year-long residencies in DUMBO, Brooklyn.",
     "deadline": "2027-01-14",
@@ -103,6 +103,21 @@
     "source": "artsake",
     "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-angles/",
     "posted": "2026-12-15"
+  },
+  {
+    "label": "Call for Art Vendors",
+    "description": "Applications for vendors are currently being accepted for the 2027 Berkshires Arts Festival. Our festival is selective, presenting juried fine art and contemporary American craft. They seek accomplished artists whose work reflects imagination, individuality, and high standards.",
+    "deadline": "2027-01-15",
+    "deadline_text": "Deadline: January 15, 2027",
+    "fee": null,
+    "disciplines": [
+      "visual"
+    ],
+    "new_england": false,
+    "url": "https://americanartmarketing.com/pages/berkshires-arts-festival-prospectus-2027",
+    "source": "artsake",
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-bending-backwards/",
+    "posted": "2026-12-29"
   },
   {
     "label": "Ucross \u2013 Fall 2027 Artist Fellowships",
@@ -133,6 +148,21 @@
     "source": "artsake",
     "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-tweeting/",
     "posted": "2026-12-22"
+  },
+  {
+    "label": "Photographers",
+    "description": "Entries are currently being accepted for the 1 3th International Open Call for Contemporary Photography . The Rhode Island Center for Photographic Arts is looking for work from established or emerging photographers for its 13th International Open Call exhibition. This Call for photography will be juried by Nick Capasso, Director of the Fitchburg Art Museum. Entry Fee: first 3 images: $45.00, Media Fee (each image over minimum): $10.00.",
+    "deadline": "2027-01-23",
+    "deadline_text": "January 23, 2027 at 11:59 PM MST",
+    "fee": "$45 fee",
+    "disciplines": [
+      "visual"
+    ],
+    "new_england": true,
+    "url": "https://www.riphotocenter.org/13th-international-call-for-entries-nick-capasso-juror/",
+    "source": "artsake",
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-bending-backwards/",
+    "posted": "2026-12-29"
   },
   {
     "label": "Artist-in-Residence Program",
@@ -195,6 +225,21 @@
     "posted": "2026-12-22"
   },
   {
+    "label": "Craft Artists",
+    "description": "Craft Exhibitors are invited to apply to the 72nd Annual South Shore Arts Festival. Festival will occur on the Cohasset Town Common, Father\u2019s Day weekend, June 18 \u2013 20, 2027. Fee: $25.00 USD per.",
+    "deadline": "2027-02-07",
+    "deadline_text": "February 7, 2027 at 11:59:00 PM (PT)",
+    "fee": "$25 fee",
+    "disciplines": [
+      "visual"
+    ],
+    "new_england": false,
+    "url": "https://www.ssac.org/craft-exhibitor-information/",
+    "source": "artsake",
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-bending-backwards/",
+    "posted": "2026-12-29"
+  },
+  {
     "label": "Provincetown Artist Residency Fellowship",
     "description": "Applications are currently being accepted for a 7-Month Arts Residency at the Fine Arts Work Center in Provincetown. They offer a visual art fellowship which includes a $1,300 monthly stipend plus a $1,000 exit stipend, private accommodations, studios for visual artists, and unrestricted time and space to create.",
     "deadline": "2027-02-07",
@@ -240,5 +285,21 @@
     "source": "artsake",
     "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-tweeting/",
     "posted": "2026-12-22"
+  },
+  {
+    "label": "Call to Artists",
+    "description": "The Marblehead Arts Association invites their juried artists to submit work for their spring themed exhibition, Around the World in 80 Days . All media are accepted, including painting, drawing, photography, sculpture, printmaking, textile, mixed media, digital art, and video. Works should be original and completed within the last three years. Fee of $10 applies. This will be waived for their Premier Artist Members.",
+    "deadline": "2027-03-02",
+    "deadline_text": "March 2, 2027",
+    "fee": "$10 fee",
+    "disciplines": [
+      "visual",
+      "film"
+    ],
+    "new_england": false,
+    "url": "https://form.jotform.com/262924806348162",
+    "source": "artsake",
+    "source_url": "https://artsake.massculturalcouncil.org/artist-opportunities-bending-backwards/",
+    "posted": "2026-12-29"
   }
 ]
